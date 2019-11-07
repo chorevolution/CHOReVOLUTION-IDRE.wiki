@@ -32,3 +32,12 @@ All developers had equivalent professional skills, and familiarity with the BPMN
 | Coordination logic | The code realizing the distributed coordination logic is automatically generated into a set of CDs, without requiring any manual intervention | Concurrency and coordination issue must be solved manually by coding the specified parallel and alternative flows | The coordination logic is realized by customizing emixer for handling parallel and alternative branches |
 | Prosumer services | The skeleton code of the prosumer services is automatically generated. Thus, developers are required to only fill in the blanks of highlighted and partially ready pieces of code | The prosumer services are manually implemented. For each choreography task of a specific choreography participant, a C\# method is coded | Prosumers services are realized through customization and manual coding of emixer Adapters |
 | Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of Adapters | The adaptation logic to bind the interface of external services and the related abstract interface is manually implemented | The adaptation logic is realized through customization and manual coding of emixer Adapters |	
+
+For each experimental unit, the table reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, the total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than fifteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than seven times longer. 
+
+| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
+| :--------: | :--------: | :--------: | :--------: |
+| Coordination logic | 0 | 100 | 24 |
+| Prosumer services | 3,5 | 6 | 24 |
+| Adaptation logic | 3,5 | 7 | 10,5 |
+| **Total** | **7** | **113 (106 saved)** | **58,5 (51,5 saved)** |
