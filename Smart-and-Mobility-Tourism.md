@@ -69,5 +69,5 @@ The following table summarizes the results of the experiment on the SMT use case
 | **Experimental units** | **Implementation (ph)** | **Maintenance (ph)** | **Evolution (ph)** | **Time saving (ph)** |
 | :--------: | :--------: | :--------: | :--------: | :--------: |
 | 1 | 7 | 0,7 | 1 | - |
-| 2 | 113 (**106 saved**) | 10 (**9,3 saved**) | 27    (**26 saved**) | 141,3 |
-| 3 | 58,5 (**51,5 saved**) | 8,5 (**7,8 saved**) | 14    (**13 saved**) | 72,3 |
+| 2 | 113 (**106 saved**) | 10 (**9,3 saved**) | 27 (**26 saved**) | 141,3 |
+| 3 | 58,5 (**51,5 saved**) | 8,5 (**7,8 saved**) | 14 (**13 saved**) | 72,3 |
