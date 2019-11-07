@@ -9,4 +9,5 @@ We evaluated the **CHOReVOLUTION** IDRE by conducting an experiment for each use
 The considered KPIs are:
 * **Effort for implementing the (possibly) distributed workflow (coordination logic)**: effort to develop the distributed coordination logic that guarantees the collaboration among the involved concrete services;
 * **Effort for implementing the missing logic (business logic)**: effort to implement the missing business logic beyond the one implemented by the reused services;
+* **Effort for integrating third-party or legacy services**: effort required to interconnect, update heterogeneous third-party or legacy services to fit the (possibly) distributed workflow specification.
 	
