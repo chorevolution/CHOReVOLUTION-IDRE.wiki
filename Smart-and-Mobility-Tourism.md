@@ -41,3 +41,5 @@ For each experimental unit, the table reports the ph employed to carry out the e
 | Prosumer services | 3,5 | 6 | 24 |
 | Adaptation logic | 3,5 | 7 | 10,5 |
 | **Total** | **7** | **113 (106 saved)** | **58,5 (51,5 saved)** |
+
+**Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **Parking** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
