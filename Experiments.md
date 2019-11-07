@@ -13,6 +13,8 @@ The KPIs are measured at three different software development phases: **implemen
 
 The considered KPIs are mapped into experimental tasks. In particular, the effort for implementing the distributed workflow is mapped into the coordination logic implementation; whereas the effort for coding the missing logic is mapped into the prosumer services implementation. Finally, the effort for reusing third-party or legacy services is mapped into the adaptation logic implementation. Therefore, in each experimental unit, we focus on three experimental tasks: coordination logic, prosumer services and adaptation logic implementations.
 
+The experiments were conducted by two different development teams. The first team was formed by two developers of the industrial partners, namely Dev1 and Dev2, engaged in the use cases development for the CHOReVOLUTION project. The second team was formed by the above two developers plus two others, namely Dev3 and Dev4, from a different project. The experimental tasks were assigned to the developers in order to eliminate the potential bias of person-task links. 
+
 **1.** **[Smart and Mobility Tourism Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Smart-and-Mobility-Tourism)**
 
 **2.** **[Urban Traffic Coordination Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Urban-Traffic-Coordination)**
