@@ -16,9 +16,8 @@ The use case starts with the mobile application **STApp** detecting the current 
 The technologies of the experimental units 2 and 3 were selected considering that the industrial partner was already familiar and skilled with them. It is clear that there exist many other equivalently powerful alternatives. However, opting for an alternative would have required a training effort that could not be afforded by the partner because of budget constraints. In any case, apart from budget constraints and assuming the possibility to opt for an alternative, we can argue that, whatever (reasonably) long the training could last, it would be not easy to reach the same level of expertise, hence possibly compromising the validity of the experiment.
 
 
-| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
+| **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** | **Experimental unit 3** |
 | :--------: | :--------: | :--------: | :--------: |
-| Coordination logic | 0 | 8 | 3 |
-| Prosumer services | 0,2 | 1 | 4 |
-| Adaptation logic | 0,5 | 1 | 1,5 |
-| **Total** | **0,7** | **10 (9,3 saved)** | **8,5 (7,8 saved)** |
+| Coordination logic | Dev1 | Dev3 | Dev2 |
+| Prosumer services | Dev2 | Dev1 | Dev4 |
+| Adaptation logic | Dev3 | Dev4 | Dev1 |
