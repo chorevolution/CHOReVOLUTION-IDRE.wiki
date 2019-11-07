@@ -67,7 +67,7 @@ For each experimental unit, the table below reports the ph employed to carry out
 The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental units 2 and 3 highlight in bold the person-hour saved by using the proposed approach. It is worth to note that the proposed approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last columns contain the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the proposed approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
 
 | **Experimental units** | **Implementation (ph)** | **Maintenance (ph)** | **Evolution (ph)** | **Time saving (ph)** |
-| :--------: | :--------: | :--------: | :--------: |
+| :--------: | :--------: | :--------: | :--------: | :--------: |
 | 1 | 7 | 0,7 | 1 | - |
 | 2 | 113 (106 saved) | 10 (9,3 saved) | 27 (26 saved) | 141,3 |
 | 3 | 58,5 (51,5 saved) | 8,5 (7,8 saved) | 14 (13 saved) | 72,3 |
