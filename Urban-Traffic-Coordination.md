@@ -17,3 +17,20 @@ As shown in the figure, Traffic information collection choreography is a long- r
 ![Traffic Segment Information Collection](https://github.com/CHOReVOLUTION/use-cases/blob/master/urban-traffic-coordination/choreographies/images/utc_traffic_segment_information_collection.png)
 
 The figure illustrates the Traffic Segment Information Collection sub-choreography. After **SEADA-TRAFFIC** receives all segment information, it interacts with **DTS-SEGMENT-TRAFFIC** for traffic information for each of the given segment through the Get Segment Traffic Information task. Afterwards, for a given road segment, **DTS-SEGMENT-TRAFFIC** requests related traffic information concurrently to **DTS-ACCIDENT** through the Segment Accident Information task; to **DTS-BRIGE** through the Bridge Status Information task; to **DTS-CONGESTION** through the Segment Congestion Information task; and to the **DTS-WEATHER** through the Segment Weather Information task. Once all information is available, **DTS-SEGMENT-TRAFFIC** interacts with **SEADA-TRAFFIC** for feeding the traffic information through the Set Segment Traffic Information task.
+
+
+**Experiment** The experiment conducted for the UTC use case employed the following experimental units. 
+
+**-Experimental unit 1:** _CHOReVOLUTION approach_ - full usage of the **CHOReVOLUTION** platform except for the development of the mobile application, which is out of the scope.
+
+**-Experimental unit 2:** _General-purpose enterprise-oriented technology_ - full usage of the development technology daily adopted by the industrial partner, i.e., NodeJS, ExpressJS framework together with other supporting libraries (xml2js, node-soap, nodemon), and Visual Studio.
+
+The technologies of the experimental unit 2 were selected considering that the industrial partner was already familiar and skilled with them. It is clear that there exist many other equivalently powerful alternatives. However, opting for an alternative would have required a training effort that could not be afforded by the partner because of budget constraints. In any case, apart from budget constraints and assuming the possibility to opt for an alternative, we can argue that, whatever (reasonably) long the training could last, it would be not easy to reach the same level of expertise, hence possibly compromising the validity of the experiment.
+
+The table below reports the experimental tasks assignment for the UTC use case. Specifically, Dev1 was assigned to the coordination logic in the experimental unit 1 and the prosumer services in the experimental unit 2. Dev2 was assigned to the prosumer services in the experimental unit 1 and the adaptation logic in the experimental unit 2. Finally, Dev3 was assigned to the adaptation logic in the experimental unit 1 and the coordination logic in the experimental unit 2.
+
+| **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** |
+| :--------: | :--------: | :--------: |
+| Coordination logic | Dev1 | Dev3 |
+| Prosumer services | Dev2 | Dev1 |
+| Adaptation logic | Dev3 | Dev2 |
