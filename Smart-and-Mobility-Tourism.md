@@ -15,7 +15,7 @@ The use case starts with the mobile application **STApp** detecting the current 
 
 The technologies of the experimental units 2 and 3 were selected considering that the industrial partner was already familiar and skilled with them. It is clear that there exist many other equivalently powerful alternatives. However, opting for an alternative would have required a training effort that could not be afforded by the partner because of budget constraints. In any case, apart from budget constraints and assuming the possibility to opt for an alternative, we can argue that, whatever (reasonably) long the training could last, it would be not easy to reach the same level of expertise, hence possibly compromising the validity of the experiment.
 
-The table below reports the experimental tasks assignment. In particular, Dev1 was assigned to the coordination logic in the experimental unit 1, the prosumer services in the experimental unit 2 and the adaptation logic in the experimental unit 3. Dev2 was assigned to the prosumer services in the experimental unit 1 and the coordination logic in the experimental unit 3. Dev3 was assigned to the adaptation logic in the experimental unit 1 and the coordination logic in the experimental unit 2. Finally, Dev4 was assigned to the adaptation logic in the experimental unit 2 and the prosumer services in the experimental unit 3. 
+The following table reports the experimental tasks assignment. In particular, Dev1 was assigned to the coordination logic in the experimental unit 1, the prosumer services in the experimental unit 2 and the adaptation logic in the experimental unit 3. Dev2 was assigned to the prosumer services in the experimental unit 1 and the coordination logic in the experimental unit 3. Dev3 was assigned to the adaptation logic in the experimental unit 1 and the coordination logic in the experimental unit 2. Finally, Dev4 was assigned to the adaptation logic in the experimental unit 2 and the prosumer services in the experimental unit 3. 
 
 | **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** | **Experimental unit 3** |
 | :--------: | :--------: | :--------: | :--------: |
@@ -44,7 +44,7 @@ For each experimental unit, the table below reports the ph employed to carry out
 
 **Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **Parking** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
 
-For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. The total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than thirteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than eleven times longer.
+For each experimental unit, the following table reports the ph employed to carry out the experimental tasks together with the total amounts of ph. The total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than thirteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than eleven times longer.
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
 | :--------: | :--------: | :--------: | :--------: |
@@ -63,3 +63,11 @@ For each experimental unit, the table below reports the ph employed to carry out
 | Prosumer services | 1 | 2 | 8 |
 | Adaptation logic | 0 | 0 | 0 |
 | **Total** | **1** | **27 (26 saved)** | **14 (13 saved)** |
+
+The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental units 2 and 3 highlight in bold the person-hour saved by using the proposed approach. It is worth to note that the proposed approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last columns contain the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the proposed approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
+
+| **Experimental units** | **Implementation (ph)** | **Maintenance (ph)** | **Evolution (ph)** | **Time saving (ph)** |
+| :--------: | :--------: | :--------: | :--------: |
+| 1 | 7 | 0,7 | 1 | - |
+| 2 | 113 (106 saved) | 10 (9,3 saved) | 27 (26 saved) | 141,3 |
+| 3 | 58,5 (51,5 saved) | 8,5 (7,8 saved) | 14 (13 saved) | 72,3 |
