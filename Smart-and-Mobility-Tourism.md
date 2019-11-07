@@ -22,3 +22,13 @@ The table below reports the experimental tasks assignment. In particular, Dev1 w
 | Coordination logic | Dev1 | Dev3 | Dev2 |
 | Prosumer services | Dev2 | Dev1 | Dev4 |
 | Adaptation logic | Dev3 | Dev4 | Dev1 |
+
+All developers had equivalent professional skills, and familiarity with the BPMN2 choreography notation and the concerned technologies. All of them started performing their tasks out of an already specified choreography. Thus, the choreography specification phase was not part of the experiment.
+
+**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation or a manual customization.
+
+| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
+| :--------: | :--------: | :--------: | :--------: |
+| Coordination logic | The code realizing the distributed coordination logic is automatically generated into a set of CDs, without requiring any manual intervention | Concurrency and coordination issue must be solved manually by coding the specified parallel and alternative flows | The coordination logic is realized by customizing emixer for handling parallel and alternative branches |
+| Prosumer services | The skeleton code of the prosumer services is automatically generated. Thus, developers are required to only fill in the blanks of highlighted and partially ready pieces of code | The prosumer services are manually implemented. For each choreography task of a specific choreography participant, a C\# method is coded | Prosumers services are realized through customization and manual coding of emixer Adapters |
+| Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of ADs | The adaptation logic to bind the interface of external services and the related abstract interface is manually implemented | The adaptation logic is realized through customization and manual coding of emixer Adapters		
