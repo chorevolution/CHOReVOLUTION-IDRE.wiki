@@ -25,7 +25,7 @@ The table below reports the experimental tasks assignment. In particular, Dev1 w
 
 All developers had equivalent professional skills, and familiarity with the BPMN2 choreography notation and the concerned technologies. All of them started performing their tasks out of an already specified choreography. Thus, the choreography specification phase was not part of the experiment.
 
-**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation or a manual customization.
+**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The table below describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation or a manual customization.
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
 | :--------: | :--------: | :--------: | :--------: |
@@ -33,7 +33,7 @@ All developers had equivalent professional skills, and familiarity with the BPMN
 | Prosumer services | The skeleton code of the prosumer services is automatically generated. Thus, developers are required to only fill in the blanks of highlighted and partially ready pieces of code | The prosumer services are manually implemented. For each choreography task of a specific choreography participant, a C\# method is coded | Prosumers services are realized through customization and manual coding of emixer Adapters |
 | Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of Adapters | The adaptation logic to bind the interface of external services and the related abstract interface is manually implemented | The adaptation logic is realized through customization and manual coding of emixer Adapters |	
 
-For each experimental unit, the table reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, the total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than fifteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than seven times longer. 
+For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, the total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than fifteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than seven times longer. 
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
 | :--------: | :--------: | :--------: | :--------: |
@@ -44,7 +44,7 @@ For each experimental unit, the table reports the ph employed to carry out the e
 
 **Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **Parking** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
 
-For each experimental unit, the table reports the ph employed to carry out the experimental tasks together with the total amounts of ph. The total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than thirteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than eleven times longer.
+For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. The total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than thirteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than eleven times longer.
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
 | :--------: | :--------: | :--------: | :--------: |
@@ -52,3 +52,14 @@ For each experimental unit, the table reports the ph employed to carry out the e
 | Prosumer services | 0,2 | 1 | 4 |
 | Adaptation logic | 0,5 | 1 | 5 |
 | **Total** | **0,7** | **10 (9,3 saved)** | **8,5 (7,8 saved)** |
+
+**Hypothesis 3 -** We found that the proposed approach significantly reduces the time required to evolve the choreography-based system. In the evolution phase, the choreography is modified by removing the task G**et Parking Information** in the left-most parallel branch and the conditional branch concerning the public transportation mode. This results in the need of a new coordination delegate and a new prosumer corresponding to the **Mobility Information Planner** participant. 
+
+For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. The general-purpose enterprise-oriented approach took twenty-six times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took thirteen times longer. In this phase the choreography has been modified by removing parts of it. This allowed all the experimental units to leverage on code reuse. It is worth to note that the time saving obtained in this phase is due to the high support to automation provided by the proposed approach with respect to the other approaches that require a manual implementation or customization, although reusing some code.
+
+| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
+| :--------: | :--------: | :--------: | :--------: |
+| Coordination logic | 0 | 25 | 6 |
+| Prosumer services | 1 | 2 | 8 |
+| Adaptation logic | 0 | 0 | 0 |
+| **Total** | **1** | **27 (26 saved)** | **14 (13 saved)** |
