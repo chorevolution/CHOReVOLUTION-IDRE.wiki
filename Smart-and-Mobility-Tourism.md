@@ -14,3 +14,11 @@ The use case starts with the mobile application **STApp** detecting the current 
 * **Experimental unit 3:** _Domain-specific system integration platform_ - full usage of the proprietary platform developed by the industrial partner, i.e., emixer. It is a content and system integrator that is specific for the travel and mobility information domain.
 
 The technologies of the experimental units 2 and 3 were selected considering that the industrial partner was already familiar and skilled with them. It is clear that there exist many other equivalently powerful alternatives. However, opting for an alternative would have required a training effort that could not be afforded by the partner because of budget constraints. In any case, apart from budget constraints and assuming the possibility to opt for an alternative, we can argue that, whatever (reasonably) long the training could last, it would be not easy to reach the same level of expertise, hence possibly compromising the validity of the experiment.
+
+
+| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
+| :--------: | :--------: | :--------: | :--------: |
+| Coordination logic | 0 | 8 | 3 |
+| Prosumer services | 0,2 | 1 | 4 |
+| Adaptation logic | 0,5 | 1 | 1,5 |
+| **Total** | **0,7** | **10 (9,3 saved)** | **8,5 (7,8 saved)** |
