@@ -16,4 +16,4 @@ The KPIs are measured at three different software development phases: **implemen
 
 **1.** **[Smart and Mobility Tourism Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Smart-and-Mobility-Tourism)**
 
-**2.** [**Urban Traffic Coordination Use Case**] (urban traffic coordination)
+**2.** **[Urban Traffic Coordination Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Urban-Traffic-Coordination)**
