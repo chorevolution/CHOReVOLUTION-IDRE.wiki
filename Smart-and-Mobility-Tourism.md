@@ -20,5 +20,5 @@ The technologies of the experimental units 2 and 3 were selected considering tha
 | :--------: | :--------: | :--------: | :--------: |
 | Coordination logic | Dev1 | Dev3 | Dev2 |
 | Prosumer services | Dev2 | Dev1 | Dev4 |
-| Adaptation logic | Dev3 | Dev4 | Dev1 |
+| Adaptation logic | Dev3 | Dev4 | Dev1 ||
 [Table caption, works as a reference][section-mmd-tables-table1]
