@@ -15,10 +15,10 @@ The use case starts with the mobile application **STApp** detecting the current 
 
 The technologies of the experimental units 2 and 3 were selected considering that the industrial partner was already familiar and skilled with them. It is clear that there exist many other equivalently powerful alternatives. However, opting for an alternative would have required a training effort that could not be afforded by the partner because of budget constraints. In any case, apart from budget constraints and assuming the possibility to opt for an alternative, we can argue that, whatever (reasonably) long the training could last, it would be not easy to reach the same level of expertise, hence possibly compromising the validity of the experiment.
 
+The table below reports the experimental tasks assignment. In particular, Dev1 was assigned to the coordination logic in the experimental unit 1, the prosumer services in the experimental unit 2 and the adaptation logic in the experimental unit 3. Dev2 was assigned to the prosumer services in the experimental unit 1 and the coordination logic in the experimental unit 3. Dev3 was assigned to the adaptation logic in the experimental unit 1 and the coordination logic in the experimental unit 2. Finally, Dev4 was assigned to the adaptation logic in the experimental unit 2 and the prosumer services in the experimental unit 3. 
 
 | **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** | **Experimental unit 3** |
 | :--------: | :--------: | :--------: | :--------: |
 | Coordination logic | Dev1 | Dev3 | Dev2 |
 | Prosumer services | Dev2 | Dev1 | Dev4 |
-| Adaptation logic | Dev3 | Dev4 | Dev1 ||
-[Table caption, works as a reference][section-mmd-tables-table1]
+| Adaptation logic | Dev3 | Dev4 | Dev1 |
