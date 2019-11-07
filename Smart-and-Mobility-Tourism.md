@@ -1,1 +1,2 @@
-Smart and Mobility Tourism Use Case
+**Introduction**
+The main scope of the Smart Mobility and Tourism use case is to realize a Collaborative Travel Agent System (CTAS) through the cooperation of several content and service providers, organizations and authorities publicly available in Genoa. The SMT use case involves a mobile application as an "Electronic Touristic Guide" that exploits CTAS in order to provide both smart mobility and touristic information.
