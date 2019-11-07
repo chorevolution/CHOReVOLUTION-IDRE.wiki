@@ -15,6 +15,7 @@ The considered KPIs are mapped into experimental tasks. In particular, the effor
 
 The experiments were conducted by two different development teams. The first team was formed by two developers of the industrial partners, namely Dev1 and Dev2, engaged in the use cases development for the **CHOReVOLUTION** project. The second team was formed by the above two developers plus two others, namely Dev3 and Dev4, from a different project. The experimental tasks were assigned to the developers in order to eliminate the potential bias of person-task links. 
 
+The details of the SMT and UTC experiments can be found at the following pages.
 **1.** **[Smart and Mobility Tourism Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Smart-and-Mobility-Tourism)**
 
 **2.** **[Urban Traffic Coordination Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Urban-Traffic-Coordination)**
