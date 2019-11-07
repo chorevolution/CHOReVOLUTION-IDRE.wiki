@@ -11,4 +11,4 @@ The use case starts with the mobile application **STApp** detecting the current 
 
 * **Experimental unit 2:** _General-purpose enterprise-oriented technology_ -- full usage of the technologies daily adopted by the industrial partner, i.e., Microsoft .Net, C#, and Visual Studio. 
 
-* **Experimental unit 3:** _Domain-specific system integration platform_ - full usage of the proprietary platform developed by the industrial partner, i.e., [emixer](http://www.e-mixer.com). It is a content and system integrator that is specific for the travel and mobility information domain.
+* **Experimental unit 3:** _Domain-specific system integration platform_ - full usage of the proprietary platform developed by the industrial partner, i.e., emixer. It is a content and system integrator that is specific for the travel and mobility information domain.
