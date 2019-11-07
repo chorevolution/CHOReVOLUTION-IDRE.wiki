@@ -47,3 +47,10 @@ All developers had equivalent professional skills, and familiarity with the BPMN
 | Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of Adapters | The adaptation logic to bind the concrete services to the choreography participants in case of interfaces mismatches is manually implemented |	
 
 For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, the total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than twelve times longer than the CHOReVOLUTION approach.
+
+| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | 
+| :--------: | :--------: | :--------: |
+| Coordination logic | 0 | 120 |
+| Prosumer services | 5 | 14 |
+| Adaptation logic | 3 | 18 |
+| **Total** | **11** | **152 (141 saved)** |
