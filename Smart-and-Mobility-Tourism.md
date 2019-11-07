@@ -7,7 +7,7 @@ The figure shows the SMT choreography specification by means of a BPMN2 Choreogr
 The use case starts with the mobile application **STApp** detecting the current position of the user, and asking for which type of point of interest to visit and which type of transport mode to use. From this information, **Tourist Agent** initiates two parallel flows in order to retrieve the information required by the "Electronic Touristic Guide". In particular, the left-most branch retrieves smart mobility information according to the selected transport mode, while the right-most branch gathers touristic information. Finally, the two parallel flows are joined together to produce the data needed for the "Electronic Touristic Guide". Finally, the guide is shown to the user by means of **STApp**.
 
 **Experiment** The experiment conducted for the SMT use case employed the following experimental units.
-* **Experimental unit 1:** _chorevolution approach_ - full usage of the \chorevolution platform except for the development of the mobile application, which is out of scope. 
+* **Experimental unit 1:** _CHOReVOLUTION approach_ - full usage of the CHOReVOLUTION platform except for the development of the mobile application, which is out of scope. 
 
 * **Experimental unit 2:** _General-purpose enterprise-oriented technology_ -- full usage of the technologies daily adopted by the industrial partner, i.e., Microsoft .Net, C#, and Visual Studio. 
 
