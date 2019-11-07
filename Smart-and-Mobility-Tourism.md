@@ -43,3 +43,12 @@ For each experimental unit, the table reports the ph employed to carry out the e
 | **Total** | **7** | **113 (106 saved)** | **58,5 (51,5 saved)** |
 
 **Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **Parking** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
+
+For each experimental unit, the table reports the ph employed to carry out the experimental tasks together with the total amounts of ph. The total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than thirteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than eleven times longer.
+
+| **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
+| :--------: | :--------: | :--------: | :--------: |
+| Coordination logic | 0 | 8 | 3 |
+| Prosumer services | 0,2 | 1 | 4 |
+| Adaptation logic | 0,5 | 1 | 5 |
+| **Total** | **0,7** | **10 (9,3 saved)** | **8,5 (7,8 saved)** |
