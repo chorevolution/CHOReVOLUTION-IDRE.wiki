@@ -17,6 +17,6 @@ The experiments were conducted by two different development teams. The first tea
 
 The details of the SMT and UTC experiments can be found at the following pages.
 
-**1.** **[Smart and Mobility Tourism Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Smart-and-Mobility-Tourism)**
+**1.** **[Smart and Mobility Tourism Use Case](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism)**
 
-**2.** **[Urban Traffic Coordination Use Case](https://github.com/CHOReVOLUTION/use-cases/wiki/Urban-Traffic-Coordination)**
+**2.** **[Urban Traffic Coordination Use Case](https://github.com/CHOReVOLUTION/IDRE/wiki/Urban-Traffic-Coordination)**
