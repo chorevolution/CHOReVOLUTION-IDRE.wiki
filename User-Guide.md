@@ -1,1 +1,1 @@
-This section describes the \chorevolution IDRE at work on realizing a choreography in the Smart Mobility and Tourism [SMT](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism) domain.
+This section describes the \chorevolution IDRE at work on realizing a choreography in the [Smart Mobility and Tourism (SMT)](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism) domain.
