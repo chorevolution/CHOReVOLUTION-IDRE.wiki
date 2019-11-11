@@ -1,4 +1,7 @@
 * [Home](https://github.com/CHOReVOLUTION/IDRE/wiki)
+* [User Manual](https://github.com/CHOReVOLUTION/IDRE/wiki/User-manual)
+  * [Installation Guide](https://github.com/CHOReVOLUTION/IDRE/wiki/Installation-guide)
+  * [User Guide](https://github.com/CHOReVOLUTION/IDRE/wiki/User-guide)
 * [Experiments](https://github.com/CHOReVOLUTION/IDRE/wiki/Experiments)
   * [Smart Mobility and Tourism](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism)
   * [Urban Traffic Coordination](https://github.com/CHOReVOLUTION/IDRE/wiki/Urban-Traffic-Coordination)
