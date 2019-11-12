@@ -81,7 +81,7 @@ Starting from the choreography specification (BPMN2 choreography diagram plus XM
 
 ![Synthesis_Process-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-1.png)
 
-* **Validation –** The first step of the CHOReVOLUTION Synthesis process is the validation of the choreography specification against the constraint imposed by BPMN2 Specification.
+* **Validation –** The first step of the CHOReVOLUTION Synthesis process is the validation of the choreography specification against the constraint imposed by the BPMN2 Specification.
 
 ![Synthesis_Process-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-2.png)
 
