@@ -64,3 +64,12 @@ A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreo
 4. Click Finish and the Synthesis project is created and opened into the **CHOReVOLUTION Studio**. In the Project Explorer view, the user can quickly navigate the elements within the selected folder or file created, as shown in the Figure.
 
 ![Synthesis_Project-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-1.png)
+
+### Create a BPMN2 Choreography Diagram
+The newly created Synthesis project contains a BPMN2 choreography diagram and an empty XML schema. The former represents a simple BPMN2 choreography containing only a choreography task, as shown in the Figure. The latter is used by the choreography developer to define the type of the messages exchanged by the participants involved in the choreography.
+
+![Synthesis_Project-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-2.png)
+
+By using the palette on the right-hand side, the choreography developer can add all the needed BPMN2 choreography elements to model the final SMT choreography diagram. The SMT choreography specification (BPMN2 choreography diagram plus XML schema) can be found [here](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/choreography/bpmn).
+
+![Synthesis_Project-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-3.png)
