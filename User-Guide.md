@@ -13,7 +13,7 @@ To create a CHOReVOLUTION Service/Thing project, in the CHOReVOLUTION Studio, ch
 
 Next, a wizard is shown which asks you for the CHOReVOLUTION Service/Thing project settings:
 1. In the Project name field, type the name of the project, e.g. **PersonalWeatherStation**. Leave
-the **_Use default location_** checkbox selected (as shown in the Figure). Click Next.
+the **Use default location** checkbox selected (as shown in the Figure). Click Next.
 
 ![New_CHOReVOLUTION_Service-Thing_Project_Wizard-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project_Wizard-1.png)
 
