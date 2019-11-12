@@ -8,4 +8,19 @@ Referring to the SMT choreography, the service provider has to create a Service/
 
 ### Create a CHOReVOLUTION Service/Thing Project
 To create a CHOReVOLUTION Service/Thing project, in the CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Service/Thing Project**, as shown in the Figure.
-![NewCHOReVOLUTIONServiceThingProject](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/NewCHOReVOLUTIONServiceThingProject.png)
+
+![New_CHOReVOLUTION_Service-Thing_Project](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project.png)
+
+Next, a wizard is shown which asks you for the CHOReVOLUTION Service/Thing project settings:
+1. In the Project name field, type the name of the project, e.g. **PersonalWeatherStation**. Leave
+the **_Use default location_** checkbox selected (as shown in the Figure). Click Next.
+
+![New_CHOReVOLUTION_Service-Thing_Project_Wizard-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project_Wizard-1.png)
+
+2. Select General Interface Description Language item and click Finish.
+
+![New_CHOReVOLUTION_Service-Thing_Project_Wizard-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project_Wizard-2.png)
+
+The project is created and opened in the IDE. In the Package Explorer view, the user can quickly navigate between the elements within the selected folder or file created, as shown in the Figure.
+
+![Personal_Weather_Stations_Service-Thing_project](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Personal_Weather_Stations_Service-Thing_project.png)
