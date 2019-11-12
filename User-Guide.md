@@ -57,7 +57,8 @@ A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreo
 
 ![New_CHOReVOLUTION_Synthesis_Project_Wizard-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-2.png)
 
-3. The next step allows to customize the default names of the project folders.
+3. The next step allows to customize the default names of the project folders. Moreover, it allows to select the synthesis generation mode. The possible values are Source Code and Executable Artefacts.
+Selecting the Source Code mode the IDRE returns the projects containing the source code of generated artefacts (BCs, SFs, As and CDs), whereas with selecting the Executable Artefacts mode the IDRE returns the generated artefacts in an executable format, i.e. WAR format. For this tutorial select the Source Code mode.
 
 ![New_CHOReVOLUTION_Synthesis_Project_Wizard-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-3.png)
 
