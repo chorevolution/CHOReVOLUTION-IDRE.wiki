@@ -1,6 +1,6 @@
 This section describes the \chorevolution IDRE at work on realizing a choreography in the [Smart Mobility and Tourism (SMT)](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism) domain. This choreography is used to show the realization of a choreography-based system by highlighting the roles played by the three types of users of the **CHOReVOLUTION IDRE**.
 
-## Service Provider - 
+# Service Provider 
 A service provider uses the IDRE in order to publish the description models of the services into the Service Inventory. The IDRE allows to deal with the heterogeneity of the services involved in a choreography. To this extent, it provides a uniform description for any service or thing, given by means of the [Generic Interface Description Language (GIDL)](https://hal.inria.fr/tel-01592623v2/document) or the [WSDL](https://www.w3.org/TR/wsdl20-primer) in case of SOAP services. GIDL supports interface description for any kind of possible services (e.g., REST services) and thing. The published services are selected in order to play the participants roles of a choreography. Then, the next phases will use the services models to synthesize the additional software artefacts (i.e., BCs, SFs, CDs, As) of the choreography.
 
 Referring to the SMT choreography, the service provider has to create a Service/Thing project inside the **CHOReVOLUTION Studio** by using a GIDL description for the following services:
