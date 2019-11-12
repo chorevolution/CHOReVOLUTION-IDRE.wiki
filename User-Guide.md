@@ -24,3 +24,24 @@ the **Use default location** checkbox selected (as shown in the Figure). Click N
 The project is created and opened in the IDE. In the Package Explorer view, the user can quickly navigate between the elements within the selected folder or file created, as shown in the Figure.
 
 ![Personal_Weather_Stations_Service-Thing_project](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Personal_Weather_Stations_Service-Thing_project.png)
+
+### Create the Interface Description
+To create a GIDL description, right-Click on Interface folder, **New -> Other -> CHOReVOLUTION -> Generic Interface Description Language**.
+
+![PWS_gidl_wizard-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl_wizard-1.png)
+
+Then, click next, type the interface description name and click Finish.
+
+![PWS_gidl_wizard-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl_wizard-2.png)
+
+An empty GIDL description is created as shown in the Figure.
+
+![PWS_gidl_wizard-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl_wizard-3.png)
+
+Starting from this empty description the user can specify all the needed elements by means of a tree editor.
+
+![PWS_gidl_wizard-4](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl_wizard-4.png)
+
+The Figure shows the GIDL description of the service Personal Weather Stations. In particular, it contains an operation (named ItemService) with a complex type for the input message (named inputDataType) and a different one for the output message (named outputDataType). All the details about the GIDL description can be found at [services-gidl-descriptions](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/services-gidl-descriptions).
+
+![PWS_gidl](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl.png)
