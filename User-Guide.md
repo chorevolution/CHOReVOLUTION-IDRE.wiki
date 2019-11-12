@@ -1,4 +1,4 @@
-This section describes the \chorevolution IDRE at work on realizing a choreography in the [Smart Mobility and Tourism (SMT)](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism) domain. This choreography is used to show the realization of a choreography-based system by highlighting the roles played by the three types of users of the **CHOReVOLUTION IDRE**.
+This guide describes the **CHOReVOLUTION IDRE** at work on realizing a choreography in the [Smart Mobility and Tourism (SMT)](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism) domain. This choreography is used to show the realization of a choreography-based system by highlighting the roles played by the three types of users of the **CHOReVOLUTION IDRE**.
 
 ## Service Provider 
 A service provider uses the IDRE in order to publish the description models of the services into the Service Inventory. The IDRE allows to deal with the heterogeneity of the services involved in a choreography. To this extent, it provides a uniform description for any service or thing, given by means of the [Generic Interface Description Language (GIDL)](https://hal.inria.fr/tel-01592623v2/document) or the [WSDL](https://www.w3.org/TR/wsdl20-primer) in case of SOAP services. GIDL supports interface description for any kind of possible services (e.g., REST services) and thing. The published services are selected in order to play the participants roles of a choreography. Then, the next phases will use the services models to synthesize the additional software artefacts (i.e., BCs, SFs, CDs, As) of the choreography.
@@ -47,4 +47,20 @@ The Figure shows the GIDL description of the service Personal Weather Stations. 
 ![PWS_gidl](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl.png)
 
 ## Choreography Developer
- 
+A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreography and to realize it. For this purpose the developer has to create a **CHOReVOLUTION Synthesis project**. The following are the steps to create a CHOReVOLUTION Synthesis project:
+
+1. Start CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Synthesis Project** and the CHOReVOLUTION synthesis project wizard is shown. Type the name of the project, e.g Smart Mobility and Tourism, the choreography name and the related choreography namespace. Leave the Use default location checkbox selected (as shown in the Figure 6.19). Note that for a proper choreography deployment description generation, the user must use the Java JDK and NOT the Java JRE.
+
+![New_CHOReVOLUTION_Synthesis_Project_Wizard-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-1.png)
+
+2. Select the Synthesis Processor from the list of available Synthesis Processor by clicking Search and then click Next.
+
+![New_CHOReVOLUTION_Synthesis_Project_Wizard-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-2.png)
+
+3. The next step allows to customize the default names of the project folders.
+
+![New_CHOReVOLUTION_Synthesis_Project_Wizard-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-3.png)
+
+4. Click Finish and the Synthesis project is created and opened into the **CHOReVOLUTION Studio**. In the Project Explorer view, the user can quickly navigate the elements within the selected folder or file created, as shown in the Figure.
+
+![Synthesis_Project-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-1.png)
