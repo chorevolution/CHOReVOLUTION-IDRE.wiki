@@ -45,3 +45,6 @@ Starting from this empty description the user can specify all the needed element
 The Figure shows the GIDL description of the service Personal Weather Stations. In particular, it contains an operation (named ItemService) with a complex type for the input message (named inputDataType) and a different one for the output message (named outputDataType). All the details about the GIDL description can be found at [services-gidl-descriptions](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/services-gidl-descriptions).
 
 ![PWS_gidl](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl.png)
+
+## Choreography Developer
+ 
