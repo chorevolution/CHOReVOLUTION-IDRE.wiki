@@ -74,3 +74,18 @@ The newly created Synthesis project contains a BPMN2 choreography diagram and an
 By using the palette on the right-hand side, the choreography developer can add all the needed BPMN2 choreography elements to model the final SMT choreography diagram. The SMT choreography specification (BPMN2 choreography diagram plus XML schema) can be found [here](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/choreography/bpmn).
 
 ![Synthesis_Project-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-3.png)
+
+### Generate the choreography-based system
+
+Starting from the choreography specification (BPMN2 choreography diagram plus XML schema) the CHOReVOLUTION synthesis process can take place. It allows to generate the CHOReVOLUTION artifacts that are needed to implement the specified choreography. For this purpose, the choreography developer has to right-click on the BPMN2 choreography diagram, smartmobilitytourism.bpmn2, and then click on **CHOReVOLUTION Tools -> Start Synthesis Processor**.
+
+![Synthesis_Process-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-1.png)
+
+* **Validation –** The first step of the CHOReVOLUTION Synthesis process is the validation of the choreography specification against the constraint imposed by BPMN2 Specification.
+
+![Synthesis_Process-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-2.png)
+
+* **Projection –** After the successful validation of the choreography specification, the CHOReVOLUTION Synthesis Processor generates a participant model for each choreography participant containing only the choreography flows that involve the considered participant, and then the CHOReVOLUTION Synthesis Processor Wizard is shown.
+
+
+
