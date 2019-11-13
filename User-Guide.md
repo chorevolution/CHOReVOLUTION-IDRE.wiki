@@ -89,7 +89,7 @@ Starting from the choreography specification (BPMN2 choreography diagram plus XM
 
 * **Selection –** 
 
-The first step of the CHOReVOLUTION Synthesis Processor Wizard requires the choreography developer to select, for each choreography participant, its corresponding service/thing from the Service Inventory. Referring to the SMT choreography, the choreography developer has to select all the REST services published into the Service Inventory in Section [create](#Service Provider). 
+The first step of the CHOReVOLUTION Synthesis Processor Wizard requires the choreography developer to select, for each choreography participant, its corresponding service/thing from the Service Inventory. Referring to the SMT choreography, the choreography developer has to select all the REST services published into the Service Inventory in Section [Service Provider](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/User-Guide#Service-Provider).
 
 ![Synthesis_Process-selection](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-selection.png)
 
