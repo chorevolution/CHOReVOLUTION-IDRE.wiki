@@ -87,11 +87,11 @@ Starting from the choreography specification (BPMN2 choreography diagram plus XM
 
 * **Projection –** After the successful validation of the choreography specification, the CHOReVOLUTION Synthesis Processor generates a participant model for each choreography participant containing only the choreography flows that involve the considered participant, and then the CHOReVOLUTION Synthesis Processor Wizard is shown.
 
-* **Selection –** 
-
-The first step of the CHOReVOLUTION Synthesis Processor Wizard requires the choreography developer to select, for each choreography participant, its corresponding service/thing from the Service Inventory. Referring to the SMT choreography, the choreography developer has to select all the REST services published into the Service Inventory in Section [Service Provider](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/User-Guide#Service-Provider).
+* **Selection –** The first step of the CHOReVOLUTION Synthesis Processor Wizard requires the choreography developer to select, for each choreography participant, its corresponding service/thing from the Service Inventory. Referring to the SMT choreography, the choreography developer has to select all the REST services published into the Service Inventory in Section [Service Provider](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/User-Guide#Service-Provider).
 
 ![Synthesis_Process-selection](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-selection.png)
+
+* **Binding Components Generation -** 
 
 
 
