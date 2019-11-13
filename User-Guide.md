@@ -58,7 +58,7 @@ A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreo
 ![New_CHOReVOLUTION_Synthesis_Project_Wizard-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-2.png)
 
 3. The next step allows to customize the default names of the project folders. Moreover, it allows to select the synthesis generation mode. The possible values are Source Code and Executable Artefacts.
-Selecting the Source Code mode the IDRE returns the projects containing the source code of generated artefacts (BCs, SFs, As and CDs), whereas with selecting the Executable Artefacts mode the IDRE returns the generated artefacts in an executable format, i.e. WAR format. For this tutorial select the Source Code mode.
+Selecting the Source Code mode the IDRE returns the projects containing the source code of generated artefacts (BCs, SFs, As and CDs), whereas with selecting the Executable Artefacts mode the IDRE returns the generated artefacts in an executable format, i.e. WAR format. For the purpose of this tutorial, the user has to select the Source Code mode.
 
 ![New_CHOReVOLUTION_Synthesis_Project_Wizard-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Synthesis_Project_Wizard-3.png)
 
@@ -91,8 +91,84 @@ Starting from the choreography specification (BPMN2 choreography diagram plus XM
 
 ![Synthesis_Process-selection](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-selection.png)
 
-* **Binding Components Generation -** 
+* **Binding Components Generation -** The Figure shows the step of the wizard that is performed to configure the Binding Components generator for those selected concrete services that do not use the [SOAP](http://www.w3.org/TR/soap/) protocol. Moreover, the choreography developer has to specify the interaction paradigm used by the client participant of the choreography, by choosing either REST or SOAP.
 
+Considering the SMT example, since all the services selected in the previous step are REST services, they are listed in the wizard together with their GIDL description. Moreover, the SMT choreography aims to provide information to an "Electronic Touristic Guide" in a mobile application. Thus, the choreography developer has to choose REST as the interaction paradigm of the client participant **STApp**.
 
+![BC generation](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-BC_generation.png)
 
+* **Security Filters Generation -** None of the selected services has security policies associated, thus the choreography developer does not have to provide the related security details. Therefore, the SF Generation step is skipped.
 
+* **Adapters Generation -** The Figure shows the view of the wizard used to solve interface mismatches. These mismatches can arise due to possible heterogeneities between the interfaces of the participant services in the choreography specification and the ones of the selected concrete services. The mismatches that the **CHOReVOLUTION Studio** is able to solve concern operation names mismatches and I/O data mapping mismatches. 
+
+Regarding the SMT choreography, all the selected services suffer some mismatches with the related choreography participants. As shown in the Figure, this step of the wizard requires the choreography developer to specify the adaptation logic for each service and each choreography task in which the service is involved.
+
+![Synthesis_Process-AD_generation-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-AD_generation-1.png)
+
+The wizard shows all the choreography tasks that require the choreography developer to specify the adaptation logic, they are grouped by their initiating participant. By clicking on the button labeled with "..." a new dialog window is opened. 
+
+![Synthesis_Process-AD_generation-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-AD_generation-2.png)
+
+By interacting with this new dialog window, the choreography developer specifies the mapping between the choreography task messages, reported on the left-most column, and the service operations messages, reported on the right-most column. The elements identified with the red shapes are mandatory to be mapped, whereas those in orange are optional. First, the choreography developer has to map the choreography task with a service operation, and then the related Input and Output messages are auto-mapped.
+
+![Synthesis_Process-AD_generation-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-AD_generation-3.png)
+
+Furthermore, the items forming the message(s) associated to the choreography task under study have to be mapped with the related items forming the specific service message. Each item has the occurrence indicator enclosed in brackets and it can have the following values:
+
+• (0) : it means that has 0 occurrences.
+
+• (?) : it means that can have 0 or 1 occurrence.
+
+• (*) : it means that can have 0 to unbounded occurrences. 
+
+• (1) : it means that has exactly 1 occurrence.
+
+• (+) : it means that has from 1 to unbounded occurrences. 
+
+• (*) : it means that has unbounded occurrences.
+
+This mapping can be realized in the ways, as explained in the following:
+
+• connecting one choreography message item with one service message item;
+
+• assigning a “static value” to a choreography message item or to a service message item. This is done by double clicking on the item and exploiting the window shown in Figure 6.33. The choreography developer can specify a static value or a concatenation of static values into the text field by possibly exploiting the message items;
+
+![Synthesis_Process-AD_generation-4](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-AD_generation-4.png)
+
+• associating several choreography message items with several service message items by means of a transformation rule. For this purpose the choreography developer has to exploit the wizard shown in Figure 6.34. By means of this wizard, the choreography developer can apply several functions to the members of the transformation rule and the fields of the request. The available functions are:
+
+   ◦ +: concatenates two or more strings;
+   ◦ static value: specifies a static value;
+   ◦ valueof(elementName,"elementValue_0":"returnValue_0","elementValue_1":"returnValue_1", ...): replaces the values {elementValue_0, elementValue_1 ... } of elementName with {returnValue_0, returnValue_0 ... };
+   ◦ json(elementName,"elementValue") takes "elementValue" from "elementName" represented in json;
+   ◦ parseDate(elementName, "regexpToBeParsed") takes an element with a "elementName" and extracts the datum using the regular expression "regextToBeParsed".
+
+![Synthesis_Process-AD_generation-4](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-AD_generation-4.png)
+
+Moreover, the adaptation logic wizard provides the **AUTO-MAP** and **USE-CASES-MAP** buttons. The former automatically generates the mappings by performing a syntactic binding, whereas the latter automatically sets the mapping for the SMT and UTC use cases. For the purpose of this tutorial, the user has to specify the adaptation logic by using the **USE-CASES-MAP** button. 
+
+* **Coordination Delegates Generation -** The last step of the wizard concerns the generation of the Coordination Delegates. 
+
+![Synthesis_Process-CD_generation-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-CD_generation-1.png)
+
+The choreography developer has to specify the so called Correlations Tasks, i.e., "causality" correlations between different choreography tasks. Two tasks in the choreography specification are correlated, although they may not appear one immediately after the other, when they respectively represent an asynchronous request (the first task) and the subsequent callback (the second task) required to send back the response to that request. This also means that the initiating (resp., receiving) participant of the first task must be the receiving (resp., initiating) one of the second correlated task.
+
+Considering the SMT choreography, the mobile application starts the choreography by sending the user preferences (current position, type of transport mode to use, etc.) and finally it gets back all the information needed to show an "Electronic Touristic Guide" to the user, so the choreography developer has to specify a correlation between the task **Get Tourist Guide** and the task **Set Tourist Guide**.
+
+![Synthesis_Process-CD_generation-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-CD_generation-2.png)
+
+By clicking on the Finish button, all the software artefacts (BCs, SFs, ADs, CDs) are generated. In addition, for each choreography participant that acts as both an initiating participant in some task and a receiving participant in some different task (i.e., Tourist Agent, Mobility Information Planner, and Tourism Information Planner) a project containing the skeleton of its business logic is generated. In particular, the choreography developer has to provide the implementation of the business logic internal to the choreography tasks where the service is involved, as either the initiating participant or the receiving one. This is the internal logic needed for the construction of the messages exchanged within the considered choreography tasks. To complete this code the developer can exploit a repository layer providing the retrieval of the messages previously exchanged by the considered participant, see right-hand side of the Figure. The business logic is specified in the **<BusinessLogic>ServiceImpl** class, where **<BusinessLogic>** is the related service name (e.g., **MobilityInformationPlanner**), see left-hand side of the Figure. 
+
+![Synthesis_Process-prosumer-business-logic_1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-prosumer-business-logic_1.png)
+
+The Figure below shows the code of the business logic added by the developer. It is the construction logic of the message g**etMobilityInfoResponse** (see local variable **result**). The implemented logic starts with the retrieval of the message **tripsResponse** sent by Journey Planner within the choreography task **Get Trips Information** (line 295). The content of this message is used to set the trip information of **getMobilityInfoResponse** (line 296). Then, the message **getMobilityInfoRequest** sent by **Tourist Agent** - in correspondence with the choreography task **Get Mobility Information** - is retrieved (lines 297-298). Based on the transportation mean chosen by the user, which is contained in the **transportMode** element of the message, different data can be used to construct the response message **getMobilityInfoResponse**.
+
+![Synthesis_Process-prosumer-business-logic_2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-prosumer-business-logic_2.png)
+
+If the chosen transportation mean is car (lines 299-304), then the message **parkingResponse** sent by Parking - within the choreography task **Get Parking Information** - and the message **trafficResponse** sent by Traffic - within the choreography task **Get Traffic Information** - are retrieved (lines 300 and 302). Afterward, the parking information contained in **parkingResponse** and the traffic information contained in **trafficResponse** are used to set the related elements of **getMobilityResponse** (lines 301 and 303).
+
+If the chosen transportation mean is public transport (lines 305-309), the latest public transportation news contained in the message **latestPTResponse** sent by Public Transportation - within the choreography task **Get Public Transportation Info** - are retrieved (lines 306-307) and the related element of **getMobilityResponse** is set (line 308).
+
+* **Choreography Architecture Generation -** Considering the selected services and the generated BCs, SFs, ADs, and CDs, an architectural description is automatically generated. A graphical representation of the choreographed system shows the architectural description related to the SMT use case. As described in the previous steps, each selected service is a REST service (R purple label) wrapped by a Binding Component (BC black label) and by an adapter (A dark blue label). The green boxes correspond to the generated Coordination Delegates. The blue box represents the mobile application.
+
+![SSynthesis_Process-Choreography_Architecture_Generation](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-Choreography_Architecture_Generation.png)
