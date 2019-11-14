@@ -169,7 +169,7 @@ If the chosen transportation mean is car (lines 299-304), then the message **par
 
 If the chosen transportation mean is public transport (lines 305-309), the latest public transportation news contained in the message **latestPTResponse** sent by Public Transportation - within the choreography task **Get Public Transportation Info** - are retrieved (lines 306-307) and the related element of **getMobilityResponse** is set (line 308).
 
-The whole implementation of the business logic of the participants Tourist Agent, Mobility Information Planner, and Tourism Information Planner can be found [here].(https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/tree/master/experiments/smart-mobility-tourism/prosumers).
+The whole implementation of the business logic of the participants Tourist Agent, Mobility Information Planner, and Tourism Information Planner can be found [here](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/tree/master/experiments/smart-mobility-tourism/prosumers).
 
 * **Choreography Architecture Generation -** Considering the selected services and the generated BCs, SFs, ADs, and CDs, an architectural description is automatically generated. A graphical representation of the choreographed system shows the architectural description related to the SMT use case. As described in the previous steps, each selected service is a REST service (R purple label) wrapped by a Binding Component (BC black label) and by an adapter (A dark blue label). The green boxes correspond to the generated Coordination Delegates. The blue box represents the mobile application.
 
