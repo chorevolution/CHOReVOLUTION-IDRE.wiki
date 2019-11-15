@@ -181,5 +181,28 @@ The whole implementation of the business logic of the participants **Tourist Age
 
 ### Deploy in the local environment
 
-To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the Apache ODE Engine and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
+To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the [Apache ODE engine](https://ode.apache.org/) and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
 
+After downloading and extracting the archives, the tomcat webservers have to be setup within the CHOReVOLUTION Studio. To setup the tomcat instance with Apache ODE, the following steps are needed: 
+
+1. Inside CHOREeVOLUTION Studio click on `No Servers are available. Click this link to create a new server...` in the `Servers` tab and select `Ode v1.x Server`
+
+![New_Server-tomcat_ode-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-1.png)
+
+2. Click Next and set ODE’s home directory and Tomcat’s home directory from tomcat instance, finally click on Finish.
+
+![New_Server-tomcat_ode-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-2.png)
+
+3. Right click on the ODE server entry and select Start and you will get the following error from the Console:
+
+![New_Server-tomcat_ode-3](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-3.png)
+
+4. To fix the error, double click on the ODE server entry in the Server View to open the server configuration and then click on `Open launch configuration`. 
+
+![New_Server-tomcat_ode-4](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-4.png)
+
+5. Under the tab Classpath select User Entries, click on `Add External JAR...` and select `tomcat-juli.jar` from `$TOMCAT_HOME/bin`, apply the change by clicking on Apply and then click on OK.
+
+![New_Server-tomcat_ode-5](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-5.png)
+
+6. Right click again on the ODE server entry and select `Start`, this time the Console will show you the correct Startup of ODE server.
