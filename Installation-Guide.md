@@ -12,7 +12,7 @@ The software requirements can be summarized as:
 
 Configure the memory settings:
 
-* If you want to tune the memory allocation for your JVM, you only need to edit the Chorevolution Studio.ini the file corresponding to your executable file. Learn more on http://www.oracle.com/technetwork/java/hotspotfaq-138619.htmlhttp://www.oracle.com/technetwork/java/hotspotfaq-138619.html.
+* If you want to tune the memory allocation for your JVM, you only need to edit the Chorevolution Studio.ini the file corresponding to your executable file. Learn more [here](http://www.oracle.com/technetwork/java/hotspotfaq-138619.html).
 
 ## Install CHOReVOLUTION IDRE
 
@@ -21,4 +21,4 @@ Download the following CHOReVOLUTION IDRE components from the latest [release](h
 
 * **Synthesis Processor:** The Synthesis Processor is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
 
-* **Syncope Identity Manager:** The Syncope Identity Manager is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script in the `bin` folder corresponding to your operating system (Linux/MacOS: `startup.sh`, Windows: `startup.bat`).
+* **Syncope Identity Manager:** The Syncope Identity Manager is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script contained in the `bin` folder corresponding to your operating system (Linux/MacOS: `startup.sh`, Windows: `startup.bat`).
