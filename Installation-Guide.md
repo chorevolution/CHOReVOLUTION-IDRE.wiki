@@ -21,4 +21,4 @@ Download the following CHOReVOLUTION IDRE components from the latest [release](h
 
 * **Synthesis Processor:** The Synthesis Processor is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
 
-* **Syncope Identity Manager:** The Syncope Identity Manager is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
+* **Syncope Identity Manager:** The Syncope Identity Manager is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script in the `bin` folder corresponding to your operating system (Linux/MacOS: `startup.sh`, Windows: `startup.bat`).
