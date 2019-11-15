@@ -213,6 +213,22 @@ To setup the other tomcat instance, the following steps are needed:
 
 ![New_Server-tomcat-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat-1.png)
 
-2. Click `Next` and set the Tomcat installation directory, finally click on Finish.
+2. Click `Next` and set the Tomcat installation directory, finally click on `Finish`.
 
 ![New_Server-tomcat-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat-2.png)
+
+Start Ode server, right click on `Ode v1.x Server at localhost` entry in the Servers tab, click on `Add and Remove`, then select **cdMobilityInformationPlanner**, **cdSTApp**, **cdTourismInformationPlanner** and **cdTouristAgent** from the available resource and click `Add >`.
+
+![Deploy_CDs-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_CDs-1.png)
+
+Finally click on `Finish` and the CDs will be deployed.
+
+![Deploy_CDs-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_CDs-2.png)
+
+Start the other tomcat instance, right click on `Tomcat v8.5 at localhost` entry, click on `Add and Remove`, then select adJourneyPlanner, adNews, adParking, adPersonalWeatherStations, adPoi, adPublicTransportation, ad Traffic, bcJourneyPlanner, bcNews, bcParking, bcPersonalWeatherStations, bcPoi, bcPublicTransportation, bcSTApp, bcTraffic, MobilityInformationPlanner, TourismInformationPlanner and TouristAgent from available resource and click `Add >`.
+
+![Deploy_services-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_services-1.png)
+
+Finally click on Finish and the services will be deployed. 
+
+![Deploy_services-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_services-2.png)
