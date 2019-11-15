@@ -17,8 +17,8 @@ Configure the memory settings:
 ## Install CHOReVOLUTION IDRE
 
 Download the following CHOReVOLUTION IDRE components from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases):
-* CHOReVOLUTION Studio: CHOReVOLUTION Studio is available for your Operating System. Save the compressed file in your system and extract the archive file on your hard drive. Launch CHOReVOLUTION Studio by double clicking on the related executable file.
+* **CHOReVOLUTION Studio:** CHOReVOLUTION Studio is available for your Operating System. Save the compressed file in your system and extract the archive file on your hard drive. Launch CHOReVOLUTION Studio by double clicking on the related executable file.
 
-* Synthesis Processor: The Synthesis Processor is embedded in the tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
+* **Synthesis Processor:** The Synthesis Processor is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
 
-* Syncope Identity Manager: The Syncope Identity Manager is embedded in the tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
+* **Syncope Identity Manager:** The Syncope Identity Manager is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/MacOS: startup.sh, Windows: startup.bat).
