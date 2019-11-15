@@ -206,3 +206,13 @@ After downloading and extracting the archives, the tomcat webservers have to be 
 ![New_Server-tomcat_ode-5](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-5.png)
 
 6. Right click again on the ODE server entry and select `Start`, this time the Console will show you the correct Startup of ODE server.
+
+To setup the other tomcat instance, the following steps are needed: 
+
+1. In the Servers tab right click and then clink on `New -> Server`. In Apache server type menu select `Tomcat v8.5 Server`, then click `Next`.
+
+![New_Server-tomcat-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat-1.png)
+
+2. Click `Next` and set the Tomcat installation directory, finally click on Finish.
+
+![New_Server-tomcat-2](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat-2.png)
