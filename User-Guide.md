@@ -178,3 +178,8 @@ The whole implementation of the business logic of the participants **Tourist Age
 * **Choreography Architecture Generation -** Considering the selected services and the generated BCs, SFs, ADs, and CDs, an architectural description is automatically generated. A graphical representation of the choreographed system shows the architectural description related to the SMT use case. As described in the previous steps, each selected service is a REST service (R purple label) wrapped by a Binding Component (BC black label) and by an adapter (A dark blue label). The green boxes correspond to the generated Coordination Delegates. The blue box represents the mobile application.
 
 ![SSynthesis_Process-Choreography_Architecture_Generation](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-Choreography_Architecture_Generation.png)
+
+### Deploy in the local environment
+
+To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the Apache ODE Engine and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
+
