@@ -3,14 +3,14 @@ For instance, the Identity Manager customizes the [Apache Syncope](https://synco
 
 <img src="https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/blob/master/images/CHOReVOLUTION_IDRE-overview.png" height="720"/>
 
-## The Front-end layer
+## (1) The Front-end layer
 **The Front-end layer** consists of the following:
 
 * **The CHOReVOLUTION Studio** is an Eclipse-based IDE that allows to **(i)** design a choreography by exploiting BPMN2 Choreography Diagrams; **(ii)** define all the details required to instrument the interaction among the services involved in the choreography (e.g. service signatures, identity attributes and roles); **(iii)** drive the generation of Binding Components (BCs), Security Filters (SFs), Adapters (As), and Coordination Delegates (CDs) exploiting the automated generation facilities offered by the back-end layer.
 
 * **The CHOReVOLUTION Console** is a web application based on Apache Syncope and it allows to **(i)** configure, administer and trigger actions on running services and choreographies; **(ii)** monitor the execution of a choreography with respect to relevant parameters, such as execution time of choreography tasks, number of messages exchanged for the execution of tasks, end-to-end deadlines, etc.
 
-## The Back-end layer
+## (2) The Back-end layer
 **The Back-end layer** consists of the following:
 
 * **The Synthesis Processor** implements the activities of the synthesis process. They are realized by a number of REST services that perform synthesis-time activities, and related model transformations, to automatically generate Binding Components, Security Filters, Coordination Delegate, Choreography Architecture, and Choreography Deployment Description. In particular, it takes as input the BPMN2 choreography diagram and the models of the participant services, and generates all the needed additional software entities that are required to concretely realize the choreography, i.e., CDs, As, SFs, and BCs. Finally, it generates a concrete description of the choreography that is passed to the Enactment Engine (via the Identity Manager) for deployment and enactment purposes.
@@ -21,5 +21,5 @@ For instance, the Identity Manager customizes the [Apache Syncope](https://synco
 
 * **The Identity Manager (IdM)** is based on Apache Syncope project and it is responsible for managing users and services. In particular, the IdM is able to query the services for supported application contexts and played roles; force a specific application context for a certain service (put in "maintenance" or disable/enable). The Service Inventory is a sub-component of the IdM. It acts as a central repository for the description models of the services and things that can be used during the synthesis process.
 
-## The Cloud layer
+## (3) The Cloud layer
 **The Cloud layer** executes concrete service choreography instances on a cloud infrastructure and adapts their execution based on the actual application context. At execution time, for each choreography, in the CHOReVOLUTION cloud, there are **(i)** a set of choreography instances at different execution states; **(ii)** a set of virtual machines executing a custom-tailored mix of services and middleware components to serve different parts of the choreography. Virtual Machines are installed and configured with services according to selectable policies. Due to the fact that EE is based on Apache Brooklyn, the CHOReVOLUTION IDRE is not constrained to a specific Infrastructure as a Service (IaaS) platform (e.g., [Open Stack](https://www.openstack.org/), [Amazon EC2](https://aws.amazon.com)).
