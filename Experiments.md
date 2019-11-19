@@ -1,8 +1,8 @@
-**CHOReVOLUTION** has been evaluated through two use cases: Smart Mobility and Tourism (SMT) and Urban Traffic Coordination (UTC).
+**CHOReVOLUTION IDRE** has been evaluated through two use cases: Smart Mobility and Tourism (SMT) and Urban Traffic Coordination (UTC).
 
 The SMT use case, has been implemented in cooperation with [Softeco](https://www.softeco.it/), the **CHOReVOLUTION** industrial partner from the Genoa city (Italy), whereas the UTC use case has been implemented in cooperation with the industrial partner from the Götheborg city (Sweden), namely [RISE Viktoria](https://www.ri.se/sv). 
 
-We evaluated the **CHOReVOLUTION** IDRE by conducting an experiment for each use case in collaboration with the related industrial partner. In particular, we have designed the experiments and trained the partners in using the **CHOReVOLUTION** platform. The goal of the experiments was to assess the benefit of the proposed approach against a set of Key Performance Indicators (KPIs). In particular, the experiments aim to measure the time saving for realizing and maintaining/evolving the two use cases with the **CHOReVOLUTION** approach, when compared to the development approaches the partners daily use.
+We evaluated the **CHOReVOLUTION IDRE** by conducting an experiment for each use case in collaboration with the related industrial partner. In particular, we have designed the experiments and trained the partners in using the **CHOReVOLUTION** platform. The goal of the experiments was to assess the benefit of the proposed approach against a set of Key Performance Indicators (KPIs). In particular, the experiments aim to measure the time saving for realizing and maintaining/evolving the two use cases with the **CHOReVOLUTION** approach, when compared to the development approaches the partners daily use.
 
 The considered KPIs are:
 * **Effort for implementing the (possibly) distributed workflow (coordination logic)**: effort to develop the distributed coordination logic that guarantees the collaboration among the involved concrete services;
