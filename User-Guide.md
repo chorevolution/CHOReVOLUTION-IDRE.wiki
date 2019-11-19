@@ -1,4 +1,5 @@
 This guide describes the **CHOReVOLUTION IDRE** at work on realizing a choreography in the [Smart Mobility and Tourism (SMT)](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism) domain. This choreography is used to show the realization of a choreography-based system by highlighting the roles played by the following types of users of the **CHOReVOLUTION IDRE**:
+
 * [Service Provider](#service-provider)
 * [Choreography Developer](#choreography-developer)
 
@@ -9,8 +10,9 @@ Referring to the SMT choreography, the service provider has to create a Service/
 **Journey Planner**, **Parking**, **Traffic**, **Public Transportation**, **Personal Weather Stations**, **Poi** and **News**. Thus the service provider has to specify them. To allow the reader to replicate all the steps of this tutorial, all the needed services descriptions can be found in the folder [services-gidl-descriptions](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/services-gidl-descriptions). The steps, for publishing the services into the service inventory, are described only for the Personal Weather Stations service. The same steps apply to the remaining services. Moreover, the publishing of the services into the service inventory can be automatized by executing the [publish-services-into-serviceinventory](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/publish-services-into-serviceinventory) through the command `mvn exec:java@gidl`.
 
 To publish a service into the service inventory, the following steps are needed:
+
 * [Create a CHOReVOLUTION Service/Thing Project](#--create-a-chorevolution-servicething-project)
-* [Create the Interface Description](#--create-the-interface-description)
+* [Create an Interface Description](#--create-an-interface-description)
 
 ### - Create a CHOReVOLUTION Service/Thing Project
 To create a CHOReVOLUTION Service/Thing project, in the CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Service/Thing Project**, as shown in the Figure.
@@ -31,7 +33,7 @@ The project is created and opened in the IDE. In the Package Explorer view, the 
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Personal_Weather_Stations_Service-Thing_project.png" alt="Personal_Weather_Stations_Service-Thing_project" height="360"/>
 
-### - Create the Interface Description
+### - Create an Interface Description
 To create a GIDL description, right-Click on Interface folder, **New -> Other -> CHOReVOLUTION -> Generic Interface Description Language**.
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl_wizard-1.png" alt="PWS_gidl_wizard-1" height="360"/>
@@ -53,7 +55,14 @@ The Figure shows the GIDL description of the service Personal Weather Stations. 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl.png" alt="PWS_gidl" height="360"/>
 
 ## Choreography Developer
-A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreography and to realize it. For this purpose the developer has to create a **CHOReVOLUTION Synthesis project**. The following are the steps to create a CHOReVOLUTION Synthesis project:
+A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreography and to realize it. For this purpose, the steps to follow are these:
+
+* [Create a CHOReVOLUTION Synthesis project](#--create-a-chorevolution-synthesis-project)
+* [Generate the choreography-based system](#--create-a-bpmn2-choreography-diagram)
+* [Deploy the choreography-based system in the local environment](#--deploy-the-choreography-based-system-in-the-local-environment)
+
+### - Create a CHOReVOLUTION Synthesis project
+The following are the steps to create a CHOReVOLUTION Synthesis project:
 
 1. Start CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Synthesis Project** and the CHOReVOLUTION synthesis project wizard is shown. Type the name of the project, e.g Smart Mobility and Tourism, the choreography name and the related choreography namespace. Leave the Use default location checkbox selected (as shown in the Figure 6.19). Note that for a proper choreography deployment description generation, the user must use the Java JDK and NOT the Java JRE.
 
@@ -185,7 +194,7 @@ The whole implementation of the business logic of the participants **Tourist Age
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-Choreography_Architecture_Generation.png" alt="Synthesis_Process-Choreography_Architecture_Generation" height="360"/>
 
-### - Deploy in the local environment
+### - Deploy the choreography-based system in the local environment
 
 To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the [Apache ODE engine](https://ode.apache.org/) and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
 
