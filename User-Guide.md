@@ -58,7 +58,7 @@ The Figure shows the GIDL description of the service Personal Weather Stations. 
 A choreography developer exploits the **CHOReVOLUTION Studio** to model a choreography and to realize it. For this purpose, the steps to follow are these:
 
 * [Create a CHOReVOLUTION Synthesis project](#--create-a-chorevolution-synthesis-project)
-* [Generate the choreography-based system](#--create-a-bpmn2-choreography-diagram)
+* [Generate the choreography-based system](#--generate-the-choreography-based-system)
 * [Deploy the choreography-based system in the local environment](#--deploy-the-choreography-based-system-in-the-local-environment)
 
 ### - Create a CHOReVOLUTION Synthesis project
