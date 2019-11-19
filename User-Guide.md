@@ -9,7 +9,7 @@ Referring to the SMT choreography, the service provider has to create a Service/
 ### Create a CHOReVOLUTION Service/Thing Project
 To create a CHOReVOLUTION Service/Thing project, in the CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Service/Thing Project**, as shown in the Figure.
 
-![New_CHOReVOLUTION_Service-Thing_Project](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project.png)
+<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project.png" alt="New_CHOReVOLUTION_Service-Thing_Project" height="360"/>
 
 Next, a wizard is shown which asks you for the CHOReVOLUTION Service/Thing project settings:
 1. In the Project name field, type the name of the project, e.g. **PersonalWeatherStation**. Leave
