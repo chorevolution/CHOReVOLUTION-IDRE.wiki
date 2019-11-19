@@ -2,6 +2,8 @@
 * [User Manual](https://github.com/CHOReVOLUTION/IDRE/wiki/User-Manual)
   * [Installation Guide](https://github.com/CHOReVOLUTION/IDRE/wiki/Installation-Guide)
   * [User Guide](https://github.com/CHOReVOLUTION/IDRE/wiki/User-Guide)
+    * [Create a CHOReVOLUTION Service/Thing Project](https://github.com/CHOReVOLUTION/IDRE/wiki/User-Guide#--create-a-chorevolution-servicething-project)
+    * [Create an Interface Description](https://github.com/CHOReVOLUTION/IDRE/wiki/User-Guide#--create-an-interface-description)
 * [Developer Guide](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/Developer-Guide)
 * [Experiments](https://github.com/CHOReVOLUTION/IDRE/wiki/Experiments)
   * [Smart Mobility and Tourism](https://github.com/CHOReVOLUTION/IDRE/wiki/Smart-Mobility-and-Tourism)
