@@ -46,9 +46,9 @@ In order to generate the CHOReVOLUTION Studio bundle, you can
 
 OR
 
-1) Run mvn clean on the chorevolution-studio\extra\eu.chorevolution.studio.eclipse.core.configurator
+1) Run `mvn clean` on the `chorevolution-studio\extra\eu.chorevolution.studio.eclipse.core.configurator`
 
-2) Run mvn -Pbuild-ide from the parent pom 
+2) Run `mvn -Pbuild-ide` from the parent pom 
 
 At the end the bundles are located in the `chorevolution-studio\releng\eu.chorevolution.studio.eclipse.product\target\products` folder.
 
