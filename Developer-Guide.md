@@ -1,4 +1,7 @@
-This section provides a list a Developer Guides to modify or extend the CHOReVOLUTION components.
+This section provides a list a Developer Guides to modify or extend the following CHOReVOLUTION IDRE components.
+* [CHOReVOLUTION Studio](#chorevolution-studio)
+* [Syncope Identity Manager](#syncope-identity-manager)
+* [Synthesis Processor](#synthesis-processor)
 
 ### Requirements
 
