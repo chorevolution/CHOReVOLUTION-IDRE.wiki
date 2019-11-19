@@ -77,7 +77,7 @@ By using the palette on the right-hand side, the choreography developer can add 
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-3.png" alt="Synthesis_Project-3" height="360"/>
 
-### Generate the choreography-based system
+### - Generate the choreography-based system
 
 Starting from the choreography specification (BPMN2 choreography diagram plus XML schema) the CHOReVOLUTION synthesis process can take place. It allows to generate the CHOReVOLUTION artifacts that are needed to implement the specified choreography. For this purpose, the choreography developer has to right-click on the BPMN2 choreography diagram, smartmobilitytourism.bpmn2, and then click on **CHOReVOLUTION Tools -> Start Synthesis Processor**.
 
