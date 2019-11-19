@@ -15,7 +15,7 @@ Next, a wizard is shown which asks you for the CHOReVOLUTION Service/Thing proje
 1. In the Project name field, type the name of the project, e.g. **PersonalWeatherStation**. Leave
 the **Use default location** checkbox selected (as shown in the Figure). Click Next.
 
-![New_CHOReVOLUTION_Service-Thing_Project_Wizard-1](https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project_Wizard-1.png)
+<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project_Wizard-1.png" alt="New_CHOReVOLUTION_Service-Thing_Project_Wizard-1" height="360"/>
 
 2. Select General Interface Description Language item and click Finish.
 
