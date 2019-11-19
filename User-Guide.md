@@ -155,7 +155,7 @@ The choreography developer has to specify the so called Correlations Tasks, i.e.
 
 Considering the SMT choreography, the mobile application starts the choreography by sending the user preferences (current position, type of transport mode to use, etc.) and finally it gets back all the information needed to show an "Electronic Touristic Guide" to the user, so the choreography developer has to specify a correlation between the task **Get Tourist Guide** and the task **Set Tourist Guide**.
 
-<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-CD_generation-2.png" alt="Synthesis_Process-CD_generation-2" height="360"/>
+<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-CD_generation-2.png" alt="Synthesis_Process-CD_generation-2" height="240"/>
 
 By clicking on the Finish button, all the software artefacts (BCs, SFs, ADs, CDs) are generated. In case the selected synthesis generation mode is **Source Code**, the projects containing the source code of generated artefacts are imported and opened in the CHOReVOLUTION Studio, as shown in the Figure.  
 
@@ -195,11 +195,11 @@ After downloading and extracting the archives, the tomcat webservers have to be 
 
 3. Right click on the ODE server entry and select Start and you will get the following error from the Console:
 
-<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-3.png" alt="New_Server-tomcat_ode-3" height="360"/>
+<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-3.png" alt="New_Server-tomcat_ode-3" height="150"/>
 
 4. To fix the error, double click on the ODE server entry in the Server View to open the server configuration and then click on `Open launch configuration`. 
 
-<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-4.png" alt="New_Server-tomcat_ode-4" height="360"/>
+<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_Server-tomcat_ode-4.png" alt="New_Server-tomcat_ode-4" height="200"/>
 
 5. Under the tab Classpath select User Entries, click on `Add External JAR...` and select `tomcat-juli.jar` from `$TOMCAT_HOME/bin`, apply the change by clicking on Apply and then click on OK.
 
@@ -221,14 +221,14 @@ Start Ode server, right click on `Ode v1.x Server at localhost` entry in the Ser
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_CDs-1.png" alt="Deploy_CDs-1" height="360"/>
 
-Finally click on `Finish` and the CDs will be deployed.
+Finally, click on `Finish` and the CDs will be deployed.
 
-<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_CDs-2.png" alt="Deploy_CDs-2" height="360"/>
+<img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_CDs-2.png" alt="Deploy_CDs-2" height="180"/>
 
 Start the other tomcat instance, right click on `Tomcat v8.5 at localhost` entry, click on `Add and Remove`, then select adJourneyPlanner, adNews, adParking, adPersonalWeatherStations, adPoi, adPublicTransportation, ad Traffic, bcJourneyPlanner, bcNews, bcParking, bcPersonalWeatherStations, bcPoi, bcPublicTransportation, bcSTApp, bcTraffic, MobilityInformationPlanner, TourismInformationPlanner and TouristAgent from available resource and click `Add >`.
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_services-1.png" alt="Deploy_services-1" height="360"/>
 
-Finally click on Finish and the services will be deployed. 
+Finally, click on Finish and the services will be deployed. 
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Deploy_services-2.png" alt="Deploy_services-2" height="360"/>
