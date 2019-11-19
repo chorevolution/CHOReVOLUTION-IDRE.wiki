@@ -8,7 +8,7 @@ A service provider uses the IDRE in order to publish the description models of t
 Referring to the SMT choreography, the service provider has to create a Service/Thing project inside the **CHOReVOLUTION Studio** by using a GIDL description for the following services:
 **Journey Planner**, **Parking**, **Traffic**, **Public Transportation**, **Personal Weather Stations**, **Poi** and **News**. Thus the service provider has to specify them. To allow the reader to replicate all the steps of this tutorial, all the needed services descriptions can be found in the folder [services-gidl-descriptions](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/services-gidl-descriptions). The steps, for publishing the services into the service inventory, are described only for the Personal Weather Stations service. The same steps apply to the remaining services. Moreover, the publishing of the services into the service inventory can be automatized by executing the [publish-services-into-serviceinventory](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/publish-services-into-serviceinventory) through the command `mvn exec:java@gidl`.
 
-### Create a CHOReVOLUTION Service/Thing Project
+### - Create a CHOReVOLUTION Service/Thing Project
 To create a CHOReVOLUTION Service/Thing project, in the CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Service/Thing Project**, as shown in the Figure.
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/New_CHOReVOLUTION_Service-Thing_Project.png" alt="New_CHOReVOLUTION_Service-Thing_Project" height="360"/>
@@ -27,7 +27,7 @@ The project is created and opened in the IDE. In the Package Explorer view, the 
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Personal_Weather_Stations_Service-Thing_project.png" alt="Personal_Weather_Stations_Service-Thing_project" height="360"/>
 
-### Create the Interface Description
+### - Create the Interface Description
 To create a GIDL description, right-Click on Interface folder, **New -> Other -> CHOReVOLUTION -> Generic Interface Description Language**.
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/PWS_gidl_wizard-1.png" alt="PWS_gidl_wizard-1" height="360"/>
@@ -68,7 +68,7 @@ Selecting the Source Code mode the IDRE returns the projects containing the sour
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-1.png" alt="Synthesis_Project-1" height="360"/>
 
-### Create a BPMN2 Choreography Diagram
+### - Create a BPMN2 Choreography Diagram
 The newly created Synthesis project contains a BPMN2 choreography diagram and an empty XML schema. The former represents a simple BPMN2 choreography containing only a choreography task, as shown in the Figure. The latter is used by the choreography developer to define the type of the messages exchanged by the participants involved in the choreography.
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Project-2.png" alt="Synthesis_Project-2" height="360"/>
@@ -181,7 +181,7 @@ The whole implementation of the business logic of the participants **Tourist Age
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-Choreography_Architecture_Generation.png" alt="Synthesis_Process-Choreography_Architecture_Generation" height="360"/>
 
-### Deploy in the local environment
+### - Deploy in the local environment
 
 To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the [Apache ODE engine](https://ode.apache.org/) and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
 
