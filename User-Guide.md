@@ -8,6 +8,10 @@ A service provider uses the IDRE in order to publish the description models of t
 Referring to the SMT choreography, the service provider has to create a Service/Thing project inside the **CHOReVOLUTION Studio** by using a GIDL description for the following services:
 **Journey Planner**, **Parking**, **Traffic**, **Public Transportation**, **Personal Weather Stations**, **Poi** and **News**. Thus the service provider has to specify them. To allow the reader to replicate all the steps of this tutorial, all the needed services descriptions can be found in the folder [services-gidl-descriptions](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/services-gidl-descriptions). The steps, for publishing the services into the service inventory, are described only for the Personal Weather Stations service. The same steps apply to the remaining services. Moreover, the publishing of the services into the service inventory can be automatized by executing the [publish-services-into-serviceinventory](https://github.com/CHOReVOLUTION/IDRE/tree/master/experiments/smart-mobility-tourism/publish-services-into-serviceinventory) through the command `mvn exec:java@gidl`.
 
+To publish a service into the service inventory, the following steps are needed:
+* [Create a CHOReVOLUTION Service/Thing Project](#--create-a-chorevolution-servicething-project)
+* [Create the Interface Description](#--create-the-interface-description)
+
 ### - Create a CHOReVOLUTION Service/Thing Project
 To create a CHOReVOLUTION Service/Thing project, in the CHOReVOLUTION Studio, choose **File -> New -> CHOReVOLUTION Service/Thing Project**, as shown in the Figure.
 
