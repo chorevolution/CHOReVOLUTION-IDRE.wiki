@@ -24,7 +24,7 @@ For instance, the Identity Manager customizes the [Apache Syncope](https://synco
 ## (3) The Cloud layer
 **The Cloud layer** executes concrete service choreography instances on a cloud infrastructure and adapts their execution based on the actual application context. At execution time, for each choreography, in the CHOReVOLUTION cloud, there are **(i)** a set of choreography instances at different execution states; **(ii)** a set of virtual machines executing a custom-tailored mix of services and middleware components to serve different parts of the choreography. Virtual Machines are installed and configured with services according to selectable policies. Due to the fact that EE is based on Apache Brooklyn, the CHOReVOLUTION IDRE is not constrained to a specific Infrastructure as a Service (IaaS) platform (e.g., [Open Stack](https://www.openstack.org/), [Amazon EC2](https://aws.amazon.com)).
 
-## What you can find in this Wiki?
+## What can you find in this Wiki?
 
 * How to install the CHOReVOLUTION IDRE in the Section [Installation Guide](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/Installation-Guide)
 * A step-by-step guide describing the CHOReVOLUTION IDRE at work to realize a choreography in the Smart Mobility and Tourism domain in the Section [User Guide](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/User-Guide)
