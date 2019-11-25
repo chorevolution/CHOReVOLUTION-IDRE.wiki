@@ -8,7 +8,7 @@ To make the most out of the CHOReVOLUTION IDRE, please consider the following ha
 The software requirements can be summarized as:
 
 * Microsoft Windows, Mac OS X or Unix Operating Systems and derived are supported
-* Latest Oracle JDK 8 or OpenJDK 8 (only Unix Operating Systems based) available is recommended.
+* Latest Oracle JDK 8 or OpenJDK 8 available is recommended.
 
 Configure the memory settings:
 
