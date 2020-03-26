@@ -1,7 +1,7 @@
 **CHOReVOLUTION IDRE** consists of software tools for choreography modeling, synthesis, security, identity management and cloud (with monitoring and overall management at run-time). As depicted in the Figure, the **CHOReVOLUTION IDRE** is layered into: **(1) a front-end layer**; **(2) a back-end layer**; and **(3) a cloud layer**. The red boxes in the figure contain the IDRE components developed from scratch. In particular, they are: the CHOReVOLUTION Studio, the CHOReVOLUTION Console, and the Synthesis Processor together with the artefacts it generates. The components outside the boxes are the ones developed on top of existing open-source projects. 
 For instance, the Identity Manager customizes the [Apache Syncope](https://syncope.apache.org/). 
 
-<img src="https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/blob/master/images/CHOReVOLUTION_IDRE-overview.png" alt="CHOReVOLUTION_IDRE-overview" height="720"/>
+<img src="https://github.com/chorevolution/CHOReVOLUTION-IDRE/blob/master/images/CHOReVOLUTION_IDRE-overview.png" alt="CHOReVOLUTION_IDRE-overview" height="720"/>
 
 ## (1) The Front-end layer
 **The Front-end layer** consists of the following:
@@ -26,7 +26,7 @@ For instance, the Identity Manager customizes the [Apache Syncope](https://synco
 
 ## What can you find in this Wiki?
 
-* How to install the CHOReVOLUTION IDRE in the Section [Installation Guide](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/Installation-Guide)
-* A step-by-step guide describing the CHOReVOLUTION IDRE at work to realize a choreography in the Smart Mobility and Tourism domain in the Section [User Guide](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/User-Guide)
-* A developer guide to modify or extend the CHOReVOLUTION IDRE components in the Section [Developer Guide](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/Developer-Guide)
-* An experimental evaluation of the CHOReVOLUTION IDRE in the Section [Experiments](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/Experiments)
+* How to install the CHOReVOLUTION IDRE in the Section [Installation Guide](https://github.com/chorevolution/CHOReVOLUTION-IDRE/wiki/Installation-Guide)
+* A step-by-step guide describing the CHOReVOLUTION IDRE at work to realize a choreography in the Smart Mobility and Tourism domain in the Section [User Guide](https://github.com/chorevolution/CHOReVOLUTION-IDRE/wiki/User-Guide)
+* A developer guide to modify or extend the CHOReVOLUTION IDRE components in the Section [Developer Guide](https://github.com/chorevolution/CHOReVOLUTION-IDRE/wiki/Developer-Guide)
+* An experimental evaluation of the CHOReVOLUTION IDRE in the Section [Experiments](https://github.com/chorevolution/CHOReVOLUTION-IDRE/wiki/Experiments)
