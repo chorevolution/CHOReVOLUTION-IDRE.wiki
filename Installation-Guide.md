@@ -16,7 +16,7 @@ Configure the memory settings:
 
 ## Install CHOReVOLUTION IDRE
 
-Download the following CHOReVOLUTION IDRE components from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases):
+Download the following CHOReVOLUTION IDRE components from the latest [release](https://github.com/chorevolution/CHOReVOLUTION-IDRE/releases):
 * **CHOReVOLUTION Studio:** CHOReVOLUTION Studio is available for your Operating System. Save the compressed file in your system and extract the archive file on your hard drive. Launch CHOReVOLUTION Studio by double clicking on the related executable file.
 
 * **Synthesis Processor:** The Synthesis Processor is embedded in a tomcat web server. Save the compressed file in your system and extract the archive file on your hard drive. Launch the Synthesis Processor through the startup script corresponding to your operating system (Linux/Mac OS: `startup.sh`, Windows: `startup.bat`).
