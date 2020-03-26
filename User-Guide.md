@@ -103,7 +103,7 @@ Starting from the choreography specification (BPMN2 choreography diagram plus XM
 
 * **Projection –** After the successful validation of the choreography specification, the CHOReVOLUTION Synthesis Processor generates a participant model for each choreography participant containing only the choreography flows that involve the considered participant, and then the CHOReVOLUTION Synthesis Processor Wizard is shown.
 
-* **Selection –** The first step of the CHOReVOLUTION Synthesis Processor Wizard requires the choreography developer to select, for each choreography participant, its corresponding service/thing from the Service Inventory. Referring to the SMT choreography, the choreography developer has to select all the REST services published into the Service Inventory in Section [Service Provider](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/wiki/User-Guide#Service-Provider).
+* **Selection –** The first step of the CHOReVOLUTION Synthesis Processor Wizard requires the choreography developer to select, for each choreography participant, its corresponding service/thing from the Service Inventory. Referring to the SMT choreography, the choreography developer has to select all the REST services published into the Service Inventory in Section [Service Provider](https://github.com/chorevolution/CHOReVOLUTION-IDRE/wiki/User-Guide#Service-Provider).
 
 <img src="https://github.com/CHOReVOLUTION/IDRE/blob/master/experiments/smart-mobility-tourism/images/Synthesis_Process-selection.png" alt="Synthesis_Process-selection" height="360"/>
 
@@ -189,7 +189,7 @@ If the chosen transportation mean is car (lines 299-304), then the message **par
 
 If the chosen transportation mean is public transport (lines 305-309), the latest public transportation news contained in the message **latestPTResponse** sent by Public Transportation - within the choreography task **Get Public Transportation Info** - are retrieved (lines 306-307) and the related element of **getMobilityResponse** is set (line 308).
 
-The whole implementation of the business logic of the participants **Tourist Agent**, **Mobility Information Planner** and **Tourism Information Planner** can be found [here](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/tree/master/experiments/smart-mobility-tourism/prosumers).
+The whole implementation of the business logic of the participants **Tourist Agent**, **Mobility Information Planner** and **Tourism Information Planner** can be found [here](https://github.com/chorevolution/CHOReVOLUTION-IDRE/tree/master/experiments/smart-mobility-tourism/prosumers).
 
 * **Choreography Architecture Generation -** Considering the selected services and the generated BCs, SFs, ADs, and CDs, an architectural description is automatically generated. A graphical representation of the choreographed system shows the architectural description related to the SMT use case. As described in the previous steps, each selected service is a REST service (R purple label) wrapped by a Binding Component (BC black label) and by an adapter (A dark blue label). The green boxes correspond to the generated Coordination Delegates. The blue box represents the mobile application.
 
@@ -197,7 +197,7 @@ The whole implementation of the business logic of the participants **Tourist Age
 
 ### - Deploy the choreography-based system in the local environment
 
-To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/seagroup-univaq/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the [Apache ODE engine](https://ode.apache.org/) and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
+To deploy the choreography-based system on the local environment two different instances of the tomcat webserver are needed. They have to be downloaded from the latest [release](https://github.com/chorevolution/CHOReVOLUTION-IDRE/releases) of CHOReVOLUTION IDRE. In particular, one instance (`apache-tomcat-8.5.40_ode`) contains the [Apache ODE engine](https://ode.apache.org/) and it is used to run the CDs; whereas in the other instance (`apache-tomcat-8.5.47`) all the services involved in the choreography will be deployed.
 
 After downloading and extracting the archives, the tomcat webservers have to be setup within the CHOReVOLUTION Studio. To setup the tomcat instance with Apache ODE, the following steps are needed: 
 
