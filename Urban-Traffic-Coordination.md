@@ -35,10 +35,7 @@ The table below reports the experimental tasks assignment for the UTC use case. 
 | Prosumer services | Dev2 | Dev1 |
 | Adaptation logic | Dev3 | Dev2 |
 
-All developers had equivalent professional skills, and familiarity with the BPMN2 choreography notation and the concerned technologies. All of them started performing their tasks out of an already specified choreography. Thus, the choreography specification phase was not part of the experiment.
-
 **Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The following table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation or a manual customization.
-
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** |
 | :--------: | :--------: | :--------: |
@@ -54,7 +51,6 @@ For each experimental unit, the table below reports the ph employed to carry out
 | Prosumer services | 5 | 14 |
 | Adaptation logic | 3 | 18 |
 | **Total** | **11** | **152 (141 saved)** |
-
 
 **Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **DTS-HERE** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
 
