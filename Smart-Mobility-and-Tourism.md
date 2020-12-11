@@ -17,6 +17,8 @@ The technologies of the experimental units 2 and 3 were selected considering tha
 
 The following table reports the experimental tasks assignment. In particular, Dev1 was assigned to the coordination logic in the experimental unit 1, the prosumer services in the experimental unit 2 and the adaptation logic in the experimental unit 3. Dev2 was assigned to the prosumer services in the experimental unit 1 and the coordination logic in the experimental unit 3. Dev3 was assigned to the adaptation logic in the experimental unit 1 and the coordination logic in the experimental unit 2. Finally, Dev4 was assigned to the adaptation logic in the experimental unit 2 and the prosumer services in the experimental unit 3. 
 
+As reported in following table, when assigning the experimental tasks to the developers: Dev1, Dev2 and Dev3, we took care to eliminate the potential bias of person-task links. This means that none of them was involved in the same task across the two experimental units. Instead, Dev4 was involved in the system design task in all the experimental units. In fact, Dev4 is an expert researcher and a domain expert that supervises the design task to ensure that the systems specified in the different notations are the same in terms of the admissible flows among the business tasks, and hence they require the same coordination logic.
+
 | **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** | **Experimental unit 3** |
 | :--------: | :--------: | :--------: | :--------: |
 | System design | Dev1, Dev4| Dev2, Dev4| Dev3, Dev4 |
