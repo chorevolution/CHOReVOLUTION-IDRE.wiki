@@ -27,30 +27,33 @@ The figure illustrates the Traffic Segment Information Collection sub-choreograp
 
 The technologies of the experimental unit 2 were selected considering that the industrial partner was already familiar and skilled with them. It is clear that there exist many other equivalently powerful alternatives. However, opting for an alternative would have required a training effort that could not be afforded by the partner because of budget constraints. In any case, apart from budget constraints and assuming the possibility to opt for an alternative, we can argue that, whatever (reasonably) long the training could last, it would be not easy to reach the same level of expertise, hence possibly compromising the validity of the experiment.
 
-The table below reports the experimental tasks assignment for the UTC use case. Specifically, Dev1 was assigned to the coordination logic in the experimental unit 1 and the prosumer services in the experimental unit 2. Dev2 was assigned to the prosumer services in the experimental unit 1 and the adaptation logic in the experimental unit 2. Finally, Dev3 was assigned to the adaptation logic in the experimental unit 1 and the coordination logic in the experimental unit 2.
+As reported in the table below, when assigning the experimental tasks to the developers: Dev1, Dev2 and Dev3, we took care to eliminate the potential bias of person-task links. This means that none of them was involved in the same task across the two experimental units. Instead, Dev4 was involved in the system design task in both experimental units. In fact, Dev4 is an expert researcher and a domain expert that supervises the design task to ensure that the two systems specified in the different notations are the same in terms of the admissible flows among the business tasks, and hence they require the same coordination logic.
 
 | **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** |
 | :--------: | :--------: | :--------: |
+| System design | Dev1, Dev4 | Dev3, Dev4 |
 | Coordination logic | Dev1 | Dev3 |
 | Prosumer services | Dev2 | Dev1 |
 | Adaptation logic | Dev3 | Dev2 |
 
-**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The following table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation or a manual customization.
+**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The following table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that, regarding the tasks: coordination logic, prosumer services and adaptation logic, the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation. 
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** |
 | :--------: | :--------: | :--------: |
+| System design | The services involved in the system and their interaction flows are specified in terms of BPMN2 choreography diagrams | The services involved in the system and their interaction flows are specified by means of the informal box-line notation adopted by the industrial partner | 
 | Coordination logic | The code realizing the distributed coordination logic is automatically generated into a set of CDs, without requiring any manual intervention | Implement the coordination logic and the business logic for each of the distributed workflows with NodeJS and Visual Studio Code IDE. Design the session handling mechanism. Design a mechanism to realize distributed workflow (subsequent tasks, parallel/decision gateways). Design a mechanism to handle asynchronous tasks in parallel | 
 | Prosumer services | The skeleton code of the prosumer services is automatically generated. Thus, developers are required to only fill in the blanks of highlighted and partially ready pieces of code | The prosumer services are manually implemented. In particular, for each choreography task involving a specific participant, all the logic to manipulate received messages and to build the messages to be sent need to be coded from scratch. The developers have to maintain the data and message storage to ensure the messages are well parsed and routed through different distributed flows with no data lost |
 | Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of Adapters | The adaptation logic to bind the concrete services to the choreography participants in case of interfaces mismatches is manually implemented |	
 
-For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, the total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than twelve times longer than the CHOReVOLUTION approach.
+For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, regarding the system design task of the experimental unit 1, the total amount of ph employed in the task for the experimental unit 1 denotes in brackets the time required to train the developers in the use of the CHOReVOLUTION IDRE. Whereas, the total amount for the experimental units 2 highlights in brackets the ph saved by using the proposed approach. Although the CHOReVOLUTION approach performed worse in the system design task, on the whole, it performed better. In fact, the general-purpose enterprise-oriented approach took more than 0.6 times longer than the \chorevolution approach.
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | 
 | :--------: | :--------: | :--------: |
+| System design | 120 **(+12)** | 80 |
 | Coordination logic | 0 | 120 |
 | Prosumer services | 5 | 14 |
 | Adaptation logic | 3 | 18 |
-| **Total** | **11** | **152 (141 saved)** |
+| **Total** | **140** | **232 (92)** |
 
 **Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **DTS-HERE** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
 
@@ -74,9 +77,9 @@ For each experimental unit, the table below reports the ph employed to carry out
 | Adaptation logic | 0,5 | 3 |
 | **Total** | **1,5** | **26,5 (25 saved)** |
 
-The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental unit 2 highlights in bold the person-hour saved by using the proposed approach. It is worth to note that the **CHOReVOLUTION** approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last columns contain the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the **CHOReVOLUTION** approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
+The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental unit 2 highlights in bold the person-hour saved by using the proposed approach. It is worth to note that the **CHOReVOLUTION** approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last column contains the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the **CHOReVOLUTION** approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
 
 | **Experimental units** | **Implementation (ph)** | **Maintenance (ph)** | **Evolution (ph)** | **Time saving (ph)** |
 | :--------: | :--------: | :--------: | :--------: | :--------: |
-| 1 | 11 | 0,7 | 1,5 | - |
-| 2 | 152 (**141 saved**) | 12,5 (**11,8 saved**) | 26,5 (**25 saved**) | 177,8 |
+| 1 | 140 | 0,7 | 1,5 | - |
+| 2 | 232 (**92 saved**) | 12,5 (**11,8 saved**) | 26,5 (**25 saved**) | 128,8 |
