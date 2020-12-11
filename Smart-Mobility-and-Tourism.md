@@ -19,9 +19,10 @@ The following table reports the experimental tasks assignment. In particular, De
 
 | **Experimental tasks** | **Experimental unit 1** | **Experimental unit 2** | **Experimental unit 3** |
 | :--------: | :--------: | :--------: | :--------: |
+| System design | Dev1, Dev4| Dev2, Dev4| Dev3, Dev4 |
 | Coordination logic | Dev1 | Dev3 | Dev2 |
-| Prosumer services | Dev2 | Dev1 | Dev4 |
-| Adaptation logic | Dev3 | Dev4 | Dev1 |
+| Prosumer services | Dev2 | Dev1 | Dev3 |
+| Adaptation logic | Dev3 | Dev2 | Dev1 |
 
 **Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The table below describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation or a manual customization.
 
