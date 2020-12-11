@@ -36,7 +36,7 @@ As reported in the table below, when assigning the experimental tasks to the dev
 | Prosumer services | Dev2 | Dev1 |
 | Adaptation logic | Dev3 | Dev2 |
 
-**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The following table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that, regarding the tasks: coordination logic, prosumer services and adaptation logic, the proposed approach provides a higher support to automation with respect to the other approaches, which require a manual implementation. 
+**Hypothesis 1 -** We found that the proposed approach significantly decreased the time required to implement the use case. The following table describes the activities performed within each experimental unit for accomplishing the experimental tasks. It is worth noticing that, regarding the tasks: coordination logic, prosumer services and adaptation logic, the proposed approach provides a higher support to automation with respect to the other approach, which requires a manual implementation. 
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** |
 | :--------: | :--------: | :--------: |
