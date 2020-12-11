@@ -52,7 +52,7 @@ For each experimental unit, the following table reports the ph employed to carry
 | Coordination logic | 0 | 8 | 3 |
 | Prosumer services | 0,2 | 1 | 4 |
 | Adaptation logic | 0,5 | 1 | 5 |
-| **Total** | **0,7** | **10 (9,3 saved)** | **8,5 (7,8 saved)** |
+| **Total** | **0,7** | **10 (9,3)** | **8,5 (7,8)** |
 
 **Hypothesis 3 -** We found that the proposed approach significantly reduces the time required to evolve the choreography-based system. In the evolution phase, the choreography is modified by removing the task G**et Parking Information** in the left-most parallel branch and the conditional branch concerning the public transportation mode. This results in the need of a new coordination delegate and a new prosumer corresponding to the **Mobility Information Planner** participant. 
 
@@ -63,12 +63,12 @@ For each experimental unit, the table below reports the ph employed to carry out
 | Coordination logic | 0 | 25 | 6 |
 | Prosumer services | 1 | 2 | 8 |
 | Adaptation logic | 0 | 0 | 0 |
-| **Total** | **1** | **27 (26 saved)** | **14 (13 saved)** |
+| **Total** | **1** | **27 (26)** | **14 (13)** |
 
-The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental units 2 and 3 highlight in bold the person-hour saved by using the proposed approach. It is worth to note that the **CHOReVOLUTION** approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last columns contain the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the **CHOReVOLUTION** approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
+The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental units 2 and 3 highlight in bold the person-hour saved by using the proposed approach. It is worth to note that the **CHOReVOLUTION** approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last column contains the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the **CHOReVOLUTION** approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
 
 | **Experimental units** | **Implementation (ph)** | **Maintenance (ph)** | **Evolution (ph)** | **Time saving (ph)** |
 | :--------: | :--------: | :--------: | :--------: | :--------: |
-| 1 | 7 | 0,7 | 1 | - |
-| 2 | 113 (**106 saved**) | 10 (**9,3 saved**) | 27 (**26 saved**) | 141,3 |
-| 3 | 58,5 (**51,5 saved**) | 8,5 (**7,8 saved**) | 14 (**13 saved**) | 72,3 |
+| 1 | 79 | 0,7 | 1 | - |
+| 2 | 153 (**74**) | 10 (**9,3**) | 27 (**26**) | 109,3 |
+| 3 | 98,5 (**19,5**) | 8,5 (**7,8**) | 14 (**13**) | 40,3 |
