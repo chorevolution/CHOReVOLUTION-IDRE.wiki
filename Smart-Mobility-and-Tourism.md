@@ -37,7 +37,7 @@ For each experimental unit, the table below reports the ph employed to carry out
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
 | :--------: | :--------: | :--------: | :--------: |
-| System design | 60**(+12)** | 40 | 40 |
+| System design | 60 **(+12)** | 40 | 40 |
 | Coordination logic | 0 | 100 | 24 |
 | Prosumer services | 3,5 | 6 | 24 |
 | Adaptation logic | 3,5 | 7 | 10,5 |
