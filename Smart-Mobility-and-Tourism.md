@@ -33,7 +33,7 @@ As reported in following table, when assigning the experimental tasks to the dev
 | Prosumer services | The skeleton code of the prosumer services is automatically generated. Thus, developers are required to only fill in the blanks of highlighted and partially ready pieces of code | The prosumer services are manually implemented. For each choreography task of a specific choreography participant, a C\# method is coded | Prosumers services are realized through customization and manual coding of emixer Adapters |
 | Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of Adapters | The adaptation logic to bind the interface of external services and the related abstract interface is manually implemented | The adaptation logic is realized through customization and manual coding of emixer Adapters |	
 
-For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, the total amounts for the experimental units 2 and 3 highlight in brackets the ph saved by using the proposed approach. The general-purpose enterprise-oriented approach took more than fifteen times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than seven times longer. 
+For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, regarding the system design task of the experimental unit 1, the total amount of ph denotes in brackets the time required to train the developers in the use of the CHOReVOLUTION IDRE. Whereas, the total amount for the experimental units 2 highlights in brackets the ph saved by using the CHOReVOLUTION approach. Although the CHOReVOLUTION approach performed worse in the system design task, on the whole, it performed better. In fact, the general-purpose enterprise-oriented approach took more than 0.9 times longer than the CHOReVOLUTION approach. The domain-specific system integration platform took more than 0.2 times longer.
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | **Experimental unit 3 (ph)** |
 | :--------: | :--------: | :--------: | :--------: |
@@ -41,8 +41,8 @@ For each experimental unit, the table below reports the ph employed to carry out
 | Coordination logic | 0 | 100 | 24 |
 | Prosumer services | 3,5 | 6 | 24 |
 | Adaptation logic | 3,5 | 7 | 10,5 |
-| **Total** | **79** | **153 (74 saved)** | **98,5 (19,5)** |
-| **Total** | **7** | **113 (106 saved)** | **58,5 (51,5)** |
+| **Total** | **79** | **153 (74)** | **98,5 (19,5)** |
+| **Total** | **7** | **113 (106)** | **58,5 (51,5)** |
 
 **Hypothesis 2 -** We found that the proposed approach provides a meaningful decrease of the time required to maintain the choreography-based system. In the maintenance phase, a different service is selected to play the role of the **Parking** participant. This results in a service substitution. The selected service has a different interface with respected to the one required by the choreography specification, hence, an adapter is needed. In particular, the proposed approach provides automatic support to the generation of the adapter, whereas the other approaches require a manual implementation or a manual customization.
 
