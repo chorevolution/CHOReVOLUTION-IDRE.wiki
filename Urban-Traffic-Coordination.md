@@ -45,7 +45,7 @@ As reported in the table below, when assigning the experimental tasks to the dev
 | Prosumer services | The skeleton code of the prosumer services is automatically generated. Thus, developers are required to only fill in the blanks of highlighted and partially ready pieces of code | The prosumer services are manually implemented. In particular, for each choreography task involving a specific participant, all the logic to manipulate received messages and to build the messages to be sent need to be coded from scratch. The developers have to maintain the data and message storage to ensure the messages are well parsed and routed through different distributed flows with no data lost |
 | Adaptation logic | Starting from an adapter model the adaptation logic is automatically generated into a set of Adapters | The adaptation logic to bind the concrete services to the choreography participants in case of interfaces mismatches is manually implemented |	
 
-For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, regarding the system design task of the experimental unit 1, the total amount of ph employed in the task for the experimental unit 1 denotes in brackets the time required to train the developers in the use of the CHOReVOLUTION IDRE. Whereas, the total amount for the experimental units 2 highlights in brackets the ph saved by using the proposed approach. Although the CHOReVOLUTION approach performed worse in the system design task, on the whole, it performed better. In fact, the general-purpose enterprise-oriented approach took more than 0.6 times longer than the \chorevolution approach.
+For each experimental unit, the table below reports the ph employed to carry out the experimental tasks together with the total amounts of ph. In particular, regarding the system design task of the experimental unit 1, the total amount of ph employed in the task for the experimental unit 1 denotes in brackets the time required to train the developers in the use of the CHOReVOLUTION IDRE. Whereas, the total amount for the experimental units 2 highlights in brackets the ph saved by using the proposed approach. Although the CHOReVOLUTION approach performed worse in the system design task, on the whole, it performed better. In fact, the general-purpose enterprise-oriented approach took more than 0.6 times longer than the CHOReVOLUTION approach.
 
 | **Tasks** | **Experimental unit 1 (ph)** | **Experimental unit 2 (ph)** | 
 | :--------: | :--------: | :--------: |
@@ -64,7 +64,7 @@ For each experimental unit, the following table reports the ph employed to carry
 | Coordination logic | 0 | 8 |
 | Prosumer services | 0,2 | 1,5 |
 | Adaptation logic | 0,5 | 3 |
-| **Total** | **0,7** | **12,5 (11,8 saved)** |
+| **Total** | **0,7** | **12,5 (11,8)** |
 
 **Hypothesis 3 -** We found that the proposed approach significantly reduces the time required to evolve the choreography-based system. In the evolution phase, the choreography task **Segment Traffic Light Information** between the participant **DTS-SEGMENT-TRAFFIC** and the new participant **DTS-TRAFFICLIGHT** is introduced into the **Traffic Segment Information Collection** sub-choreography. The service selected to play the role of the participant **DTS-TRAFFICLIGHT** has a different interface with respected to the one required by the choreography specification. Thus, an adapter, a new coordination delegate and a new prosumer corresponding to the **DTS-SEGMENT-TRAFFIC** participant are needed.
 
@@ -75,11 +75,11 @@ For each experimental unit, the table below reports the ph employed to carry out
 | Coordination logic | 0 | 20 |
 | Prosumer services | 1 | 3,5 |
 | Adaptation logic | 0,5 | 3 |
-| **Total** | **1,5** | **26,5 (25 saved)** |
+| **Total** | **1,5** | **26,5 (25)** |
 
 The following table summarizes the results of the experiment on the SMT use case by distinguishing the implementation, maintenance, and evolution phases. In particular, the experimental unit 2 highlights in bold the person-hour saved by using the proposed approach. It is worth to note that the **CHOReVOLUTION** approach results in a decrease of the required development time in all the considered development phases: implementation (hypothesis 1), maintenance (hypothesis 2) and evolution (hypothesis 3). Concerning the implementation phase, the decrease of the development time is due to the high support to automation provided by the proposed approach with respect to the other approaches. Regarding the maintenance and the evolution phases, the decrease is more significant in the latter, where the changes affect the choreography specification, than in the maintenance phase, where the changes affected the services involved in the choreography-based system. Moreover, the last column contains the total amounts of ph saved for each experimental unit. This result, together with the amount of ph saved in each experimental unit, reveals that the **CHOReVOLUTION** approach has great potential in developing choreography-based systems, and the use case got a full benefit from it.
 
 | **Experimental units** | **Implementation (ph)** | **Maintenance (ph)** | **Evolution (ph)** | **Time saving (ph)** |
 | :--------: | :--------: | :--------: | :--------: | :--------: |
 | 1 | 140 | 0,7 | 1,5 | - |
-| 2 | 232 (**92 saved**) | 12,5 (**11,8 saved**) | 26,5 (**25 saved**) | 128,8 |
+| 2 | 232 (**92**) | 12,5 (**11,8**) | 26,5 (**25**) | 128,8 |
